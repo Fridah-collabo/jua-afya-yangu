@@ -1,0 +1,84 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Disease {
+  id            String          @id @default(cuid())
+  slug          String          @unique
+  nameSw        String
+  nameEn        String
+  category      DiseaseCategory
+  descriptionSw String          @db.Text
+  symptomsSw    String[]
+  causesSw      String[]
+  preventionSw  String[]
+  treatmentSw   String          @db.Text
+  redFlagsSw    String[]
+  ageGroups     AgeGroup[]
+  gender        Gender          @default(ALL)
+  severity      Severity        @default(MODERATE)
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+
+  @@index([category])
+}
+
+enum DiseaseCategory {
+  COMMUNICABLE
+  NCD
+  CHILD_UNDER5
+  OTHER
+}
+
+enum AgeGroup {
+  INFANT
+  CHILD
+  TEEN
+  ADULT
+  ELDERLY
+}
+
+enum Gender {
+  ALL
+  MALE
+  FEMALE
+}
+
+enum Severity {
+  MILD
+  MODERATE
+  SEVERE
+}
+
+model HospitalCache {
+  id        String   @id @default(cuid())
+  cacheKey  String   @unique // `${latRounded}:${lngRounded}:${radius}:${type}`
+  payload   Json
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([expiresAt])
+}
+
+model HospitalDetailCache {
+  placeId   String   @id
+  payload   Json
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([expiresAt])
+}

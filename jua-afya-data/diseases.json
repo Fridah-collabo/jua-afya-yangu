@@ -1,0 +1,4628 @@
+[
+ {
+  "no": 1,
+  "slug": "plasmodium-falciparum-malaria",
+  "group": "COMMUNICABLE",
+  "category": "MOSQ",
+  "nameEn": "Plasmodium falciparum malaria",
+  "nameSw": "Malaria ya kawaida (Plasmodium falciparum)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Unaipata ukiumwa na mbu jike aina ya Anopheles aliye na vijidudu vya malaria.",
+  "whereSw": "Maeneo ya Ziwa Victoria na pwani yana joto na maji yaliyotuama, hivyo mbu huzaliana mwaka mzima. Highlands za magharibi huwa na milipuko ya msimu baada ya mvua.",
+  "counties": [
+   "Busia",
+   "Siaya",
+   "Kisumu",
+   "Migori",
+   "Homa Bay",
+   "Mombasa",
+   "Kilifi",
+   "Kwale"
+  ],
+  "zones": [
+   "LAKE",
+   "COAST",
+   "WESTERN_HIGHLAND"
+  ],
+  "aboutSw": "Ndiyo aina kuu ya malaria Kenya. Ukichelewa kutibiwa inaweza kuwa malaria kali na kuhatarisha maisha, kwa hiyo pima na utibiwe hospitali mapema.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 2,
+  "slug": "plasmodium-vivax-and-p-ovale-malaria",
+  "group": "COMMUNICABLE",
+  "category": "MOSQ",
+  "nameEn": "Plasmodium vivax and P. ovale malaria",
+  "nameSw": "Malaria ya kurudiarudia (P. vivax na P. ovale)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na mbu jike aina ya Anopheles.",
+  "whereSw": "Magharibi mwa Kenya (ziwa na highlands) na pwani: mbu wapo na hali ya hewa ni ya joto na unyevu, hivyo vijidudu hukua vizuri.",
+  "counties": [],
+  "zones": [
+   "LAKE",
+   "WESTERN_HIGHLAND",
+   "COAST"
+  ],
+  "aboutSw": "Hutokea mara chache kuliko malaria ya kawaida. Vijidudu vinaweza kujificha kwenye ini na kurudi baadaye, kwa hiyo daktari anaweza kuongeza matibabu ya kuviondoa kabisa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 3,
+  "slug": "plasmodium-malariae-malaria",
+  "group": "COMMUNICABLE",
+  "category": "MOSQ",
+  "nameEn": "Plasmodium malariae malaria",
+  "nameSw": "Malaria ya P. malariae",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na mbu jike aina ya Anopheles.",
+  "whereSw": "Eneo la Ziwa Victoria na maeneo ya chini ya pwani: ni joto na unyevu, mbu wapo kila wakati na watu wengine hubeba vijidudu kidogo kwa muda mrefu.",
+  "counties": [],
+  "zones": [
+   "LAKE",
+   "COAST"
+  ],
+  "aboutSw": "Si ya kawaida sana, mara nyingi huja pamoja na aina nyingine ya malaria. Homa huja kila siku ya nne na vijidudu vinaweza kubaki mwilini kwa kiwango kidogo kwa muda mrefu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 4,
+  "slug": "pulmonary-tuberculosis",
+  "group": "COMMUNICABLE",
+  "category": "TB",
+  "nameEn": "Pulmonary tuberculosis (TB)",
+  "nameSw": "TB ya mapafu (Kifua Kikuu)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Inaenea hewani mtu mwenye TB anapokohoa au kupiga chafya.",
+  "whereSw": "Miji mikubwa kama Nairobi na Mombasa, na kaunti zenye HIV nyingi au watu wengi wanaoishi pamoja: nyumba zisizo na hewa safi na kinga dhaifu ya mwili huchangia kuenea.",
+  "counties": [
+   "Nairobi",
+   "Mombasa"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Ni ugonjwa mkuu wa kuambukiza unaoshambulia mapafu na ni kipaumbele cha mpango wa TB nchini. Ukikohoa kwa wiki mbili au zaidi, nenda clinic upimwe.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 5,
+  "slug": "extrapulmonary-tuberculosis",
+  "group": "COMMUNICABLE",
+  "category": "TB",
+  "nameEn": "Extrapulmonary tuberculosis",
+  "nameSw": "TB nje ya mapafu",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Inaenea hewani, kisha vijidudu vinasambaa hadi kwenye tezi, pleura (utando wa pafu), uti wa mgongo/ubongo au mifupa.",
+  "whereSw": "Miji (Nairobi, Mombasa) na kaunti za magharibi zenye HIV nyingi: hutokea zaidi pale kinga imedhoofishwa na HIV isiyotibiwa au utapiamlo, na vipimo vikichelewa.",
+  "counties": [
+   "Nairobi",
+   "Mombasa"
+  ],
+  "zones": [
+   "URBAN",
+   "LAKE"
+  ],
+  "aboutSw": "Inajumuisha TB ya tezi, maji kwenye pafu, TB ya kusambaa mwilini (miliary) na TB ya ubongo. Ni ya kawaida zaidi kwa watoto wadogo na watu wenye kinga dhaifu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 6,
+  "slug": "drug-resistant-tb",
+  "group": "COMMUNICABLE",
+  "category": "TB",
+  "nameEn": "Drug-resistant TB (MDR/XDR-TB)",
+  "nameSw": "TB sugu (MDR/XDR-TB)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Inaenea hewani kama TB ya kawaida, lakini vijidudu vimekuwa sugu kwa dawa za kawaida, mara nyingi kwa sababu mtu aliacha dawa katikati.",
+  "whereSw": "Miji mikubwa (Nairobi, Mombasa) na pale watu waliacha matibabu ya TB au wanaishi na mgonjwa wa TB sugu.",
+  "counties": [
+   "Nairobi",
+   "Mombasa"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Inahitaji vipimo maalum vya makohozi (molecular), dawa za 'second-line' na msaada wa karibu ili uchukue dawa zote bila kuruka.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 7,
+  "slug": "hiv-1-infection",
+  "group": "COMMUNICABLE",
+  "category": "HIVAIDS",
+  "nameEn": "HIV-1 infection",
+  "nameSw": "HIV (Virusi vya Ukimwi)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kupitia damu, ngono bila kinga, na mama kumwambukiza mtoto.",
+  "whereSw": "Kaunti za ziwa upande wa magharibi (Homa Bay, Siaya, Kisumu, Migori) na njia kuu za miji: historia ya ugonjwa, watu kusafiri sana na tofauti za upatikanaji wa kupima na kinga.",
+  "counties": [
+   "Homa Bay",
+   "Siaya",
+   "Kisumu",
+   "Migori"
+  ],
+  "zones": [
+   "LAKE",
+   "URBAN"
+  ],
+  "aboutSw": "Ni virusi vinavyodhoofisha kinga ya mwili. Unadhibitiwa kwa dawa za ARV maisha yote na kupimwa 'viral load' mara kwa mara.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 8,
+  "slug": "acquired-immunodeficiency-syndrome",
+  "group": "COMMUNICABLE",
+  "category": "HIVAIDS",
+  "nameEn": "Acquired Immunodeficiency Syndrome (AIDS)",
+  "nameSw": "Ukimwi (AIDS)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Ni hatua ya juu ya HIV ambayo haijatibiwa au haidhibitiwi.",
+  "whereSw": "Kaunti zenye HIV nyingi pamoja na kuchelewa kupima au kuanza dawa (magharibi na miji): bila ARV kwa wakati, kinga (CD4) hushuka na magonjwa nyemelezi huingia.",
+  "counties": [],
+  "zones": [
+   "LAKE",
+   "URBAN"
+  ],
+  "aboutSw": "Kinga inakuwa dhaifu sana, mtu anapata magonjwa nyemelezi au saratani zinazohusiana na Ukimwi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 9,
+  "slug": "community-acquired-pneumonia",
+  "group": "COMMUNICABLE",
+  "category": "RESP",
+  "nameEn": "Community-acquired pneumonia",
+  "nameSw": "Nimonia (Pneumonia)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Inasababishwa na bakteria (kama Streptococcus pneumoniae na Haemophilus influenzae), virusi au vijidudu vingine vinavyoshambulia mapafu.",
+  "whereSw": "Highlands zenye baridi, mitaa ya mabanda mijini na nyumba zenye moshi wa kupikia: baridi ya usiku, moshi wa kuni/makaa, msongamano na utapiamlo hupunguza uwezo wa mapafu kupambana.",
+  "counties": [],
+  "zones": [
+   "HIGHLAND",
+   "URBAN"
+  ],
+  "aboutSw": "Ni sababu kubwa ya magonjwa ya kupumua na watu kulazwa hospitali kwa kila umri.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 10,
+  "slug": "acute-bronchitis-and-bronchiolitis",
+  "group": "COMMUNICABLE",
+  "category": "RESP",
+  "nameEn": "Acute bronchitis and bronchiolitis",
+  "nameSw": "Bronchitis na Bronchiolitis (maambukizi ya njia ya hewa)",
+  "ages": [
+   "NB",
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": "Virusi kama RSV, flu, rhinovirus, parainfluenza na adenovirus.",
+  "whereSw": "Mitaa yenye msongamano, vituo vya kulea watoto na wakati wa baridi/mvua kote Kenya: kuwa karibu na wengine na moshi wa ndani huchochea.",
+  "counties": [],
+  "zones": [
+   "ALL",
+   "URBAN"
+  ],
+  "aboutSw": "Maambukizi ya virusi kwenye njia ya hewa na mapafu. Bronchiolitis ni hatari zaidi kwa watoto wachanga na wadogo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 11,
+  "slug": "influenza",
+  "group": "COMMUNICABLE",
+  "category": "RESP",
+  "nameEn": "Influenza (seasonal flu)",
+  "nameSw": "Flu (Influenza)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Virusi vya influenza A na B vinaenea kwa matone ya hewa na vitu vilivyoguswa.",
+  "whereSw": "Miji (Nairobi, Mombasa) na maeneo yenye mabadiliko ya baridi/mvua: watu kukutana wengi na hali ya hewa huchangia kuenea.",
+  "counties": [
+   "Nairobi",
+   "Mombasa"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Homa, kikohozi na maumivu ya mwili. Hutokea kwa milipuko wakati fulani wa mwaka.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 12,
+  "slug": "covid-19",
+  "group": "COMMUNICABLE",
+  "category": "RESP",
+  "nameEn": "COVID-19",
+  "nameSw": "UVIKO-19 (COVID-19)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Virusi vya SARS-CoV-2 vinaenea kupitia hewa na matone.",
+  "whereSw": "Vituo vikubwa vya usafiri na kaunti zenye watu wengi (Nairobi, Mombasa): msongamano, kusafiri kila siku na mikutano ndani ya majengo huchangia.",
+  "counties": [
+   "Nairobi",
+   "Mombasa"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Inafuatiliwa na mfumo wa Kenya wa magonjwa ya milipuko, ikiwa na chanjo na vipimo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 13,
+  "slug": "cholera",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Cholera",
+  "nameSw": "Kipindupindu (Cholera)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Unakunywa maji au kula chakula chenye vijidudu vya Vibrio cholerae.",
+  "whereSw": "Mabanda mijini, maeneo yenye ukame au mafuriko na kaunti za mipakani/ASAL: maji machafu, kukosa vyoo, watu kuhama na uhaba wa maji.",
+  "counties": [],
+  "zones": [
+   "URBAN",
+   "ASAL"
+  ],
+  "aboutSw": "Husababisha kuharisha maji mengi sana na mwili kupoteza maji haraka. Ni dharura, nenda hospitali mara moja. Kipindupindu lazima kiripotiwe mara moja kwa serikali.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 14,
+  "slug": "typhoid-fever",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Typhoid fever",
+  "nameSw": "Typhoid (Homa ya matumbo)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Unakula au kunywa chakula/maji yaliyochafuliwa na kinyesi chenye vijidudu vya Salmonella Typhi.",
+  "whereSw": "Mitaa yenye watu wengi na usafi duni, na maji yasiyochemshwa: msongamano, chakula cha mtaani kisicho safi, visima vilivyochafuka au mabomba yanayovuja.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Homa ya muda mrefu, tumbo kuuma na mwili kuchoka. Inahusiana na usafi duni.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 15,
+  "slug": "non-typhoidal-salmonellosis",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Non-typhoidal salmonellosis",
+  "nameSw": "Salmonella (si typhoid)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kula chakula, kuku, mayai au kushika wanyama waliochafuliwa na Salmonella.",
+  "whereSw": "Miji na pembezoni mwake penye joto la kuhifadhi chakula, na nyumba zinazofuga kuku au wanyama: chakula kutohifadhiwa au kuoshwa vizuri.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Husababisha kuharisha na kutapika. Kwa watu dhaifu inaweza kuingia kwenye damu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 16,
+  "slug": "shigellosis",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Shigellosis (bacillary dysentery)",
+  "nameSw": "Kuhara damu (Shigella)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kinyesi kufika kinywani kupitia mikono, maji au chakula kichafu.",
+  "whereSw": "Mabanda, kambi za waliokimbia makazi na maeneo yasiyo na maji au sehemu za kunawa: vijidudu vichache tu vinatosha kuambukiza haraka.",
+  "counties": [],
+  "zones": [
+   "URBAN",
+   "ASAL"
+  ],
+  "aboutSw": "Husababisha kuharisha damu, homa na kuhisi haja kila mara.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 17,
+  "slug": "rotavirus-gastroenteritis",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Rotavirus gastroenteritis",
+  "nameSw": "Rotavirus (kuharisha kwa watoto)",
+  "ages": [
+   "NB",
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": "Kinyesi kufika kinywani kupitia mikono, vitu na maji machafu.",
+  "whereSw": "Maeneo yenye chanjo ndogo, msongamano au maji/usafi duni: virusi hudumu na huenea kwa watoto kupitia mikono na vitu.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Sababu kuu ya watoto wachanga na wadogo kuharisha sana na kupoteza maji. Chanjo ya watoto inakinga.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 18,
+  "slug": "norovirus-gastroenteritis",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Norovirus gastroenteritis",
+  "nameSw": "Norovirus (kutapika na kuharisha)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Chakula, maji au vitu vilivyochafuliwa, au kugusana na mtu mwenye virusi.",
+  "whereSw": "Mitaa yenye msongamano, shule, vituo vya afya na maeneo ya maji machafu: virusi hudumu kwenye vitu na vichache vinatosha, hivyo huenea haraka.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Kutapika ghafla na kuharisha maji, huenea haraka nyumbani na kwenye taasisi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 19,
+  "slug": "amoebiasis",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Amoebiasis (amoebic dysentery)",
+  "nameSw": "Kuhara damu ya amoeba (Amoebiasis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kunywa au kula maji/chakula chenye vijidudu vya Entamoeba histolytica.",
+  "whereSw": "Maeneo ya maji ambayo hayajatibiwa na majitaka mabaya: vijidudu hustahimili klorini na hukaa kwenye maji na mboga mbichi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Husababisha matumbo kuvimba na kuharisha, na mara chache jipu kwenye ini.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 20,
+  "slug": "giardiasis",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Giardiasis",
+  "nameSw": "Giardia (kuharisha kwa muda mrefu)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kumeza vijidudu kwenye maji machafu au kinyesi kufika kinywani.",
+  "whereSw": "Vijijini, pembezoni mwa miji na maeneo yaliyoathiriwa na mafuriko ambako watu hutumia maji ya mto, bwawa au kisima yasiyotibiwa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kuharisha kwa muda mrefu (maji au mafuta), tumbo kujaa gesi na mwili kutopata virutubisho vizuri.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 21,
+  "slug": "cryptosporidiosis",
+  "group": "COMMUNICABLE",
+  "category": "ENTERIC",
+  "nameEn": "Cryptosporidiosis",
+  "nameSw": "Cryptosporidium (kuharisha kwa wenye kinga dhaifu)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kumeza vijidudu kwenye maji, chakula, au kugusa wanyama/binadamu wenye vijidudu.",
+  "whereSw": "Jamii zenye maji machafu, zinazogusa mifugo au zenye HIV na utapiamlo mwingi: vijidudu hustahimili klorini na husababisha ugonjwa wa muda mrefu kwa wenye kinga dhaifu.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kuharisha maji, kali na kudumu kwa wenye HIV ya hali ya juu au utapiamlo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 22,
+  "slug": "measles",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Measles",
+  "nameSw": "Surua (Measles)",
+  "ages": [
+   "U5",
+   "SCH"
+  ],
+  "sex": "ALL",
+  "howSw": "Virusi vinavyoenea hewani na kwa kugusana moja kwa moja.",
+  "whereSw": "Kaunti na sub-counties zenye pengo la chanjo, wafugaji wanaohama na maeneo ya mipakani au waliokimbia makazi: watoto wasiochanjwa hujilimbikiza na ugonjwa huenea haraka.",
+  "counties": [],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Homa na vipele, huambukiza sana. Ni ugonjwa unaotakiwa kuripotiwa mara moja.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 23,
+  "slug": "rubella",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Rubella (German measles)",
+  "nameSw": "Rubella (Surua ya Kijerumani)",
+  "ages": [
+   "U5",
+   "SCH",
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": "Virusi vinavyoenea kwa matone ya hewa.",
+  "whereSw": "Jamii ambazo hazijamaliza chanjo ya rubella, na shule au nyumba zenye msongamano: huenea kati ya watoto na vijana wasiochanjwa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kwa kawaida ni homa na vipele vyepesi, lakini mama mjamzito akipata, mtoto anaweza kuzaliwa na ulemavu mkubwa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 24,
+  "slug": "meningococcal-meningitis",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Meningococcal meningitis",
+  "nameSw": "Homa ya uti wa mgongo (Meningococcal)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Bakteria ya Neisseria meningitidis inaenea kwa matone ya hewa na kuwa karibu sana na mgonjwa.",
+  "whereSw": "Maeneo yenye msongamano (mabweni, taasisi), msimu wa ukame/vumbi na ukanda wa kaskazini/mipakani: hewa kavu inachubua njia ya hewa na kukaa karibu ndani huongeza kuenea.",
+  "counties": [],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Inaanza haraka: uti wa mgongo/ubongo kuvimba au damu kuchafuka. Ni dharura, nenda hospitali mara moja.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 25,
+  "slug": "streptococcus-pneumoniae-meningitis",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Streptococcus pneumoniae meningitis",
+  "nameSw": "Homa ya uti wa mgongo (Pneumococcal)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Bakteria ya pneumococcus hupanda kutoka puani/koo hadi kwenye damu na uti wa mgongo.",
+  "whereSw": "Maeneo yenye chanjo ya pneumococcal ndogo, msongamano au HIV na magonjwa ya kupumua mengi: ugonjwa huingia kwa urahisi kwa watoto, wazee na wenye kinga dhaifu.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Sababu kuu ya meningitis ya bakteria kwa umri wote. Chanjo ya pneumococcal inakinga.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 26,
+  "slug": "poliomyelitis",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Poliomyelitis (acute flaccid paralysis)",
+  "nameSw": "Polio (kupooza ghafla kwa mtoto)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": "Kinyesi kufika kinywani (kinyesi-kinywa).",
+  "whereSw": "Mipakani, wafugaji wanaohama na maeneo yenye usafi duni au chanjo ndogo: kuvuka mipaka na watoto wasiochanjwa huweka hatari.",
+  "counties": [],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Hufuatiliwa kwa kuangalia watoto wanaopata kupooza ghafla (AFP) ili Kenya iendelee kuwa huru na polio.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 27,
+  "slug": "pertussis",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Pertussis (whooping cough)",
+  "nameSw": "Kifaduro (Whooping cough)",
+  "ages": [
+   "NB",
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": "Bakteria ya Bordetella pertussis inaenea kwa matone ya hewa.",
+  "whereSw": "Mahali watoto wachanga wamechelewa chanjo ya pentavalent au nyumba zenye msongamano: mtoto asiye na kinga huambukizwa na wanaokohoa nyumbani.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Vipindi vikali vya kukohoa. Ni hatari kwa watoto wachanga kabla hawajamaliza chanjo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 28,
+  "slug": "diphtheria",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Diphtheria",
+  "nameSw": "Dondakoo (Diphtheria)",
+  "ages": [
+   "U5",
+   "SCH"
+  ],
+  "sex": "ALL",
+  "howSw": "Matone ya hewa au vidonda vya ngozi vyenye bakteria ya Corynebacterium diphtheriae.",
+  "whereSw": "Mahali penye chanjo ya pentavalent ndogo na msongamano: bila kinga, bakteria wanaotengeneza sumu husababisha ugonjwa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inaweza kuziba njia ya hewa kwa utando na sumu kuharibu viungo. Chanjo ya pentavalent inakinga.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 29,
+  "slug": "tetanus",
+  "group": "COMMUNICABLE",
+  "category": "VPD",
+  "nameEn": "Tetanus (neonatal and adult)",
+  "nameSw": "Pepopunda (Tetanus)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Vijidudu vya kwenye udongo huingia kwenye jeraha au kitovu cha mtoto kisicho safi.",
+  "whereSw": "Vijijini/mashambani na maeneo yenye udongo na mifugo, au pale kujifungua/jeraha hakukufanyiwa usafi: vijidudu vipo kwenye udongo na samadi na huingia kupitia jeraha au kukata kitovu kwa kifaa kisicho salama, hasa chanjo isipokamilika.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Misuli kukaza na kuuma, taya kufunga (lockjaw). Inazuiwa kwa chanjo ya tetanus na usafi wakati wa kujifungua na kutibu jeraha.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 30,
+  "slug": "hepatitis-a",
+  "group": "COMMUNICABLE",
+  "category": "HEP",
+  "nameEn": "Hepatitis A",
+  "nameSw": "Homa ya ini A (Hepatitis A)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Chakula au maji machafu, au kinyesi kufika kinywani.",
+  "whereSw": "Maeneo yenye maji machafu, usafi duni na msongamano: kinyesi huchafua maji ya kunywa au chakula.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Homa ya ini ya muda mfupi: macho/ngozi kuwa za manjano na uchovu, kwa kawaida huisha yenyewe.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 31,
+  "slug": "hepatitis-b",
+  "group": "COMMUNICABLE",
+  "category": "HEP",
+  "nameEn": "Hepatitis B",
+  "nameSw": "Homa ya ini B (Hepatitis B)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Damu, mama kwa mtoto wakati wa kuzaliwa, na ngono.",
+  "whereSw": "Maeneo ambako ugonjwa umekuwepo kwa muda mrefu, damu isiyopimwa au vifaa visivyosafishwa, na pale mtoto hakupata chanjo ya kuzaliwa au mama hakupimwa: maambukizi hutokea wakati wa kuzaliwa au kwa damu/ngono.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inaweza kuwa sugu na kusababisha ini kukakamaa (cirrhosis) au saratani ya ini. Chanjo ya watoto inakinga.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 32,
+  "slug": "hepatitis-c",
+  "group": "COMMUNICABLE",
+  "category": "HEP",
+  "nameEn": "Hepatitis C",
+  "nameSw": "Homa ya ini C (Hepatitis C)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Damu: sindano au vifaa vichafu, au damu iliyoongezwa bila kupimwa.",
+  "whereSw": "Mahali penye damu isiyopimwa kihistoria, sindano/vifaa visivyo salama, matumizi ya sindano za madawa, au taratibu zinazotumia chombo kimoja kwa watu wengi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mara nyingi hakuna dalili mwanzoni. Baada ya muda inaweza kuharibu ini na kusababisha saratani.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 33,
+  "slug": "hepatitis-e",
+  "group": "COMMUNICABLE",
+  "category": "HEP",
+  "nameEn": "Hepatitis E",
+  "nameSw": "Homa ya ini E (Hepatitis E)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kunywa maji machafu yenye virusi vya Hepatitis E.",
+  "whereSw": "Maeneo yanayofurika, ya waliokimbia makazi au yenye uhaba wa maji na usafi duni: mvua kubwa huosha kinyesi hadi kwenye maji.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Ini kuvimba ghafla. Ni hatari zaidi kwa wajawazito.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 34,
+  "slug": "dengue-fever",
+  "group": "COMMUNICABLE",
+  "category": "MOSQ",
+  "nameEn": "Dengue fever",
+  "nameSw": "Dengue (Homa ya dengue)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na mbu aina ya Aedes, ambao huuma mchana.",
+  "whereSw": "Pwani (Mombasa, Kwale) na maeneo ya joto ya mijini kaskazini mashariki (mfano Garissa): joto, vyombo vya kuhifadhi maji, matairi na mazingira ya mjini/pwani huzalisha mbu wa Aedes.",
+  "counties": [
+   "Mombasa",
+   "Kwale",
+   "Garissa"
+  ],
+  "zones": [
+   "COAST",
+   "URBAN"
+  ],
+  "aboutSw": "Homa kali, kichwa kuuma sana, maumivu ya mwili na hatari ya kutoka damu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 35,
+  "slug": "chikungunya-fever",
+  "group": "COMMUNICABLE",
+  "category": "MOSQ",
+  "nameEn": "Chikungunya fever",
+  "nameSw": "Chikungunya",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na mbu aina ya Aedes.",
+  "whereSw": "Pwani (Kwale/Ukunda, Mombasa) na miji ya ziwa (Kisumu): mbu wa Aedes huzaliana kwenye maji yaliyotuama majumbani na kwenye taka.",
+  "counties": [
+   "Kwale",
+   "Mombasa",
+   "Kisumu"
+  ],
+  "zones": [
+   "COAST",
+   "LAKE"
+  ],
+  "aboutSw": "Homa na maumivu makali ya viungo ambayo wakati mwingine hukaa muda mrefu. Mbu wanaoambukiza ni wale wale wa dengue.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 36,
+  "slug": "rift-valley-fever",
+  "group": "COMMUNICABLE",
+  "category": "ZOON",
+  "nameEn": "Rift Valley Fever (RVF)",
+  "nameSw": "Homa ya Bonde la Ufa (Rift Valley Fever)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na mbu walioambukizwa, au kugusa damu, nyama au maji ya mwili ya mifugo wagonjwa.",
+  "whereSw": "Maeneo ya wafugaji na umwagiliaji yanayofurika (Tana River, Garissa, Turkana, Marsabit na mabonde ya Rift Valley): mvua kubwa huzaa mbu na kusababisha milipuko ya mifugo; kuchinja au kushika mifugo wagonjwa huwaweka watu hatarini.",
+  "counties": [
+   "Tana River",
+   "Garissa",
+   "Turkana",
+   "Marsabit"
+  ],
+  "zones": [
+   "RIFT",
+   "ASAL"
+  ],
+  "aboutSw": "Ugonjwa wa virusi unaotoka kwa wanyama, unahusiana na mvua nyingi na mafuriko, na huathiri mifugo na binadamu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 37,
+  "slug": "yellow-fever",
+  "group": "COMMUNICABLE",
+  "category": "MOSQ",
+  "nameEn": "Yellow fever",
+  "nameSw": "Homa ya manjano (Yellow Fever)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na mbu aina ya Aedes au Haemagogus.",
+  "whereSw": "Maeneo ya kando ya misitu, magharibi/Rift Valley na njia za kusafiri mipakani: mbu wapo na watu husafiri.",
+  "counties": [],
+  "zones": [
+   "RIFT",
+   "WESTERN_HIGHLAND"
+  ],
+  "aboutSw": "Homa ya virusi inayoweza kusababisha kutoka damu. Inafuatiliwa, na chanjo inahitajika kwa baadhi ya safari.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 38,
+  "slug": "brucellosis",
+  "group": "COMMUNICABLE",
+  "category": "ZOON",
+  "nameEn": "Brucellosis",
+  "nameSw": "Brucellosis (homa ya mifugo)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kunywa maziwa mabichi yasiyochemshwa, au kugusa mifugo wagonjwa.",
+  "whereSw": "Maeneo ya wafugaji (Turkana, Marsabit, Samburu, Wajir, Garissa, Kajiado): kuchunga ng'ombe, ngamia, mbuzi na kondoo, kusaidia kuzaa mifugo na kunywa maziwa mabichi.",
+  "counties": [
+   "Turkana",
+   "Marsabit",
+   "Samburu",
+   "Wajir",
+   "Garissa",
+   "Kajiado"
+  ],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Ugonjwa wa bakteria unaotoka kwa wanyama na ni wa kawaida kwa wafugaji Kenya.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 39,
+  "slug": "anthrax",
+  "group": "COMMUNICABLE",
+  "category": "ZOON",
+  "nameEn": "Anthrax",
+  "nameSw": "Kimeta (Anthrax)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kugusa wanyama au mizoga iliyoambukizwa, au kula nyama yenye vijidudu.",
+  "whereSw": "Kaunti za wafugaji katika Rift Valley, Eastern na maeneo ya wafugaji: kuchinja au kushika mifugo wagonjwa/waliokufa na kula nyama isiyokaguliwa.",
+  "counties": [],
+  "zones": [
+   "RIFT",
+   "ASAL"
+  ],
+  "aboutSw": "Ugonjwa wa bakteria kutoka kwa wanyama unaoweza kuathiri ngozi, tumbo au mapafu. Lazima uripotiwe mara moja.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 40,
+  "slug": "rabies",
+  "group": "COMMUNICABLE",
+  "category": "ZOON",
+  "nameEn": "Rabies",
+  "nameSw": "Kichaa cha mbwa (Rabies)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa au kukwaruzwa na mnyama mwenye kichaa, hasa mbwa.",
+  "whereSw": "Vijijini, pembezoni mwa miji na jamii zenye mbwa wengi (sehemu za Machakos, Makueni, Kitui, Siaya na pwani/miji): mbwa wasiochanjwa, ufahamu mdogo wa kuosha jeraha na kupata chanjo ya PEP, na umbali wa kliniki.",
+  "counties": [
+   "Machakos",
+   "Makueni",
+   "Kitui",
+   "Siaya"
+  ],
+  "zones": [
+   "COAST",
+   "URBAN"
+  ],
+  "aboutSw": "Karibu daima huua dalili zikianza. Ukiumwa na mbwa: osha jeraha kwa sabuni na maji mengi, kisha nenda hospitali mara moja kupata PEP.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 41,
+  "slug": "leptospirosis",
+  "group": "COMMUNICABLE",
+  "category": "ZOON",
+  "nameEn": "Leptospirosis",
+  "nameSw": "Leptospirosis (homa ya mkojo wa panya)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kugusa maji au udongo uliochafuliwa na mkojo wa panya au wanyama; vijidudu huingia kupitia michubuko au utando laini.",
+  "whereSw": "Mitaa ya mijini inayofurika, mashamba ya mpunga/umwagiliaji na mahali pa mifugo: maji ya mvua huchanganyika na mkojo wa panya na mifugo.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Homa, maumivu ya misuli, manjano, na ini au figo kuathirika baada ya kugusa maji ya mafuriko.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 42,
+  "slug": "tick-borne-relapsing-fever-and-rickettsioses",
+  "group": "COMMUNICABLE",
+  "category": "ZOON",
+  "nameEn": "Tick-borne relapsing fever and rickettsioses",
+  "nameSw": "Homa ya kupe (Relapsing fever na Rickettsia)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na kupe walio na vijidudu vya Borrelia au Rickettsia.",
+  "whereSw": "Nyumba za sakafu ya udongo vijijini, maeneo ya malisho, na Rift Valley/savanna/maeneo kame: kupe laini hujificha kwenye nyufa za sakafu na kupe ngumu hupatikana kwenye vichaka na mifugo.",
+  "counties": [],
+  "zones": [
+   "RIFT",
+   "ASAL"
+  ],
+  "aboutSw": "Homa zinazorudiarudia au vipele vya homa ya kupe kwa watu wa vijijini.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 43,
+  "slug": "visceral-leishmaniasis",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Visceral leishmaniasis (kala-azar)",
+  "nameSw": "Kala-azar (Visceral leishmaniasis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na inzi wa mchanga (sand fly).",
+  "whereSw": "Kaunti kame (Turkana, West Pokot, Wajir, Marsabit, Garissa na sehemu za Kajiado/Kitui): joto kavu, vichuguu vya mchwa, mashamba ya mishita, ufugaji na inzi wa mchanga kuzaliana karibu na nyumba.",
+  "counties": [
+   "Turkana",
+   "West Pokot",
+   "Wajir",
+   "Marsabit",
+   "Garissa",
+   "Kajiado",
+   "Kitui"
+  ],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Homa ya muda mrefu, wengu kuvimba, upungufu wa damu na kukonda sana.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 44,
+  "slug": "cutaneous-leishmaniasis",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Cutaneous leishmaniasis",
+  "nameSw": "Leishmaniasis ya ngozi",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na inzi wa mchanga.",
+  "whereSw": "Sehemu chache za nyanda za juu/kame, Rift Valley na karibu na Mlima Elgon: inzi wa mchanga huzaliana karibu na mashimo, miamba na kingo za misitu ambako watu wanaishi au wanafanya kazi.",
+  "counties": [],
+  "zones": [
+   "RIFT",
+   "HIGHLAND"
+  ],
+  "aboutSw": "Vidonda au uvimbe wa ngozi unaodumu kwa muda mrefu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 45,
+  "slug": "urogenital-and-intestinal-schistosomiasis",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Urogenital and intestinal schistosomiasis (bilharzia)",
+  "nameSw": "Bilharzia (Schistosomiasis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kugusa maji baridi yenye vijidudu kutoka kwa konokono (kuogelea, kuoga, kufua, kuvua samaki au kulima).",
+  "whereSw": "Ziwa Victoria (hasa S. mansoni), pwani (Tana River, Kwale, Kilifi, Lamu: hasa S. haematobium) na sehemu za Central/Eastern ya chini: konokono hukaa kwenye kingo za ziwa/mto, mabwawa na mifereji ya umwagiliaji.",
+  "counties": [
+   "Tana River",
+   "Kwale",
+   "Kilifi",
+   "Lamu"
+  ],
+  "zones": [
+   "LAKE",
+   "COAST"
+  ],
+  "aboutSw": "Hutokea karibu na maziwa, mito na mashamba ya umwagiliaji. Husababisha mkojo wa damu, tumbo kuuma na viungo kuharibika.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 46,
+  "slug": "soil-transmitted-helminthiases",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Soil-transmitted helminthiases (ascariasis, trichuriasis, hookworm)",
+  "nameSw": "Minyoo ya tumbo (Ascaris, Trichuris, Hookworm)",
+  "ages": [
+   "U5",
+   "SCH"
+  ],
+  "sex": "ALL",
+  "howSw": "Kumeza mayai kutoka kwenye udongo, au mabuu kuingia kwenye ngozi (mfano miguuni bila viatu).",
+  "whereSw": "Maeneo ya joto na unyevu ya magharibi na pwani (Tana River, Kwale, Lamu na ziwa) na pale panakosa vyoo au viatu: udongo wenye unyevu husaidia mabuu kuishi.",
+  "counties": [
+   "Tana River",
+   "Kwale",
+   "Lamu"
+  ],
+  "zones": [
+   "COAST",
+   "LAKE"
+  ],
+  "aboutSw": "Minyoo ya kawaida inayochangia upungufu wa damu, tumbo kuuma na watoto kutokua vizuri.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 47,
+  "slug": "lymphatic-filariasis",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Lymphatic filariasis",
+  "nameSw": "Matende na busha (Lymphatic filariasis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na mbu wanaobeba minyoo ya filaria (Wuchereria bancrofti).",
+  "whereSw": "Pwani ya Kenya: joto na mbu wanaozaliana kwenye maji yaliyotuama au ya chumvi karibu na makazi.",
+  "counties": [],
+  "zones": [
+   "COAST"
+  ],
+  "aboutSw": "Inaweza kusababisha miguu kuvimba (matende), busha na maambukizi ya mishipa ya maji yanayorudiarudia.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 48,
+  "slug": "onchocerciasis",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Onchocerciasis (river blindness)",
+  "nameSw": "Upofu wa mto (River blindness)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuumwa na inzi weusi (blackflies) karibu na mito inayotiririka kwa kasi.",
+  "whereSw": "Maeneo ya zamani ya magharibi karibu na mito yenye mtiririko wa haraka: inzi huzaliana kwenye maji yanayotiririka tu, hivyo wakulima na watumiaji wa mto huumwa.",
+  "counties": [],
+  "zones": [
+   "WESTERN_HIGHLAND"
+  ],
+  "aboutSw": "Vinundu kwenye ngozi, kuwashwa sana na hatimaye kupoteza kuona.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 49,
+  "slug": "trachoma",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Trachoma",
+  "nameSw": "Trakoma (Trachoma)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Inzi wanaotafuta macho, vidole au vitambaa vichafu.",
+  "whereSw": "Maeneo kame/wafugaji (Turkana, Samburu, Marsabit, Kajiado, Narok): uhaba wa maji hupunguza kuosha uso, na kinyesi cha mifugo na ukame huvutia inzi.",
+  "counties": [
+   "Turkana",
+   "Samburu",
+   "Marsabit",
+   "Kajiado",
+   "Narok"
+  ],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Maambukizi ya macho yanayorudiarudia husababisha kope kujikunja ndani na hatimaye kuziba macho.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 50,
+  "slug": "leprosy",
+  "group": "COMMUNICABLE",
+  "category": "NTD",
+  "nameEn": "Leprosy (Hansen's disease)",
+  "nameSw": "Ukoma (Leprosy)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kuishi karibu sana na mgonjwa kwa muda mrefu, kupitia kupumua au ngozi.",
+  "whereSw": "Baadhi ya kaunti za pwani na magharibi zenye historia ya wagonjwa: kuishi karibu kwa muda mrefu na dalili kutambuliwa kuchelewa.",
+  "counties": [],
+  "zones": [
+   "COAST",
+   "LAKE"
+  ],
+  "aboutSw": "Huathiri neva na ngozi. Unatibika kwa dawa mchanganyiko, na kuanza mapema huzuia ulemavu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 51,
+  "slug": "syphilis",
+  "group": "COMMUNICABLE",
+  "category": "STI",
+  "nameEn": "Syphilis",
+  "nameSw": "Kaswende (Syphilis)",
+  "ages": [
+   "TEEN",
+   "AD",
+   "NB"
+  ],
+  "sex": "ALL",
+  "howSw": "Ngono, au mama kumwambukiza mtoto tumboni.",
+  "whereSw": "Miji, njia za usafiri/mipakani na kaunti ambako kina mama hawapimwi mapema wakati wa ujauzito: watu husafiri sana na vipimo vya mapema vya wenza/wajawazito huchelewa.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Vidonda sehemu za siri, vipele mwilini na matatizo ya baadaye. Kaswende ya kuzaliwa inazuiwa kwa kupima kwenye clinic ya wajawazito.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 52,
+  "slug": "gonorrhoea",
+  "group": "COMMUNICABLE",
+  "category": "STI",
+  "nameEn": "Gonorrhoea",
+  "nameSw": "Kisonono (Gonorrhoea)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": "Ngono bila kinga.",
+  "whereSw": "Miji, vituo vya usafiri na watu wenye ufikiaji mdogo wa kondomu/clinic: mitandao ya watu wengi, kutokuwa na dalili na wenza kutotibiwa.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Majimaji kutoka sehemu za siri. Isipotibiwa inaweza kusababisha PID. Usugu wa dawa unafuatiliwa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 53,
+  "slug": "genital-chlamydia-infection",
+  "group": "COMMUNICABLE",
+  "category": "STI",
+  "nameEn": "Genital chlamydia infection",
+  "nameSw": "Klamidia (Chlamydia)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": "Ngono bila kinga, au mama kumwambukiza mtoto wakati wa kuzaliwa.",
+  "whereSw": "Miji na vijana/watu wazima wanaofanya ngono ambapo kupima si kawaida: mara nyingi hakuna dalili hivyo kupima na kutibiwa huchelewa.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Mara nyingi hakuna dalili mwanzoni. Inaweza kusababisha PID, maambukizi ya mrija wa mkojo na maambukizi ya macho.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 54,
+  "slug": "trichomoniasis",
+  "group": "COMMUNICABLE",
+  "category": "STI",
+  "nameEn": "Trichomoniasis",
+  "nameSw": "Trichomonas (maambukizi ya sehemu za siri)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": "Ngono bila kinga.",
+  "whereSw": "Miji na pembezoni mwake penye upimaji/matibabu kidogo: huendelea pale wenza hawatibiwi kwa pamoja.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Sababu ya kawaida ya kutokwa ute ukeni na kuwashwa sehemu za siri.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 55,
+  "slug": "genital-herpes",
+  "group": "COMMUNICABLE",
+  "category": "STI",
+  "nameEn": "Genital herpes (HSV-1/HSV-2)",
+  "nameSw": "Herpes ya sehemu za siri (HSV)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": "Kugusana ngozi na ngozi au utando laini na mtu mwenye virusi.",
+  "whereSw": "Miji na maeneo yenye HIV nyingi: virusi hukaa mwilini maisha yote na vidonda huongeza hatari ya kupata HIV.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Vipele au vidonda vyenye maumivu sehemu za siri vinavyorudiarudia.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 56,
+  "slug": "essential-hypertension",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Essential hypertension",
+  "nameSw": "Presha ya kupanda (Hypertension)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na miji inayokua (Nairobi, Kiambu, Mombasa, Kisumu, Nakuru) na wazee: mabadiliko ya lishe (chumvi na vyakula vilivyosindikwa), kukaa sana, stress na kuchelewa kupimwa presha.",
+  "counties": [
+   "Nairobi",
+   "Kiambu",
+   "Mombasa",
+   "Kisumu",
+   "Nakuru"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Presha ya damu iliyo juu kila wakati. Ni chanzo kikuu cha stroke, matatizo ya moyo na figo. Pima presha mara kwa mara.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 57,
+  "slug": "hypertensive-crisis-emergency",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Hypertensive crisis / emergency",
+  "nameSw": "Presha kupanda ghafla (Hypertensive crisis)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pale dawa za presha hazipatikani au hazichukuliwi vizuri: kuacha dawa, chumvi nyingi au presha ambayo haijawahi kugunduliwa vinaweza kuipandisha ghafla.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Presha kupanda sana, wakati mwingine ikiumiza viungo kama ubongo au moyo. Inahitaji kushushwa haraka hospitali.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 58,
+  "slug": "ischemic-heart-disease-and-angina",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Ischemic heart disease and angina",
+  "nameSw": "Ugonjwa wa mishipa ya moyo na angina (kifua kubana)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwake penye presha, kisukari, cholesterol na uvutaji sigara: mishipa ya moyo hupungua polepole kwa miaka kutokana na hatari hizi na kukaa sana.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Damu kidogo kufika kwenye moyo husababisha maumivu ya kifua. Hupimwa kwa tathmini ya hatari ya moyo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 59,
+  "slug": "myocardial-infarction",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Myocardial infarction (heart attack)",
+  "nameSw": "Shambulio la moyo (Heart attack)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na wazee wenye presha, kisukari au wanaovuta sigara ambao hawadhibiti hali hizo: mishipa ya moyo hupasuka na damu kuganda zaidi pale hatari hizi zimekusanyika.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Sehemu ya moyo inaumia kwa sababu mshipa umeziba. Ni dharura, nenda hospitali mara moja.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 60,
+  "slug": "heart-failure",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Heart failure",
+  "nameSw": "Moyo kushindwa kufanya kazi (Heart failure)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji (kutokana na presha na ugonjwa wa mishipa ya moyo) na jamii zenye rheumatic heart disease au cardiomyopathy ya baada ya kujifungua/ya virusi: moyo hulemewa kwa muda mrefu au valvu/misuli kuharibika.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Moyo unashindwa kusukuma damu vizuri: kupumua kwa shida, uchovu na miguu kuvimba.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 61,
+  "slug": "rheumatic-heart-disease",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Rheumatic heart disease",
+  "nameSw": "Ugonjwa wa valvu za moyo (Rheumatic heart disease)",
+  "ages": [
+   "SCH",
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": "Hutokana na koo lenye bakteria ya strep lisilotibiwa au linalorudiarudia (rheumatic fever).",
+  "whereSw": "Jamii zenye msongamano na pale koo la watoto halitibiwi vizuri: maambukizi ya koo yasiyotibiwa mara kwa mara husababisha kinga ya mwili kuharibu valvu za moyo.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Valvu za moyo huharibika baada ya rheumatic fever. Kutibu koo lenye strep mapema kunazuia.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 62,
+  "slug": "cardiomyopathies",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Cardiomyopathies",
+  "nameSw": "Misuli ya moyo kuharibika (Cardiomyopathy)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kote Kenya: aina ya baada ya kujifungua huonekana kwa kina mama, na aina za kurithi/virusi hupatikana zaidi hospitali kubwa za rufaa. Chanzo ni maumbile, mimba, presha au virusi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Misuli au umeme wa moyo una tatizo, ikiwemo dilated, hypertrophic na peripartum cardiomyopathy.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 63,
+  "slug": "cardiac-arrhythmias",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Cardiac arrhythmias (e.g. atrial fibrillation)",
+  "nameSw": "Moyo kudunda vibaya (Arrhythmia, mfano Atrial fibrillation)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na wazee wenye magonjwa ya moyo, valvu au presha: moyo kupanuka, presha, tezi au moyo kushindwa hubadilisha umeme wa moyo.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Mapigo ya moyo yasiyo sawa yanayoweza kusababisha moyo kudunda kwa nguvu, kuzimia, moyo kushindwa au stroke.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 64,
+  "slug": "ischemic-stroke",
+  "group": "NCD",
+  "category": "STROKE",
+  "nameEn": "Ischemic stroke",
+  "nameSw": "Stroke ya kuziba (Ischemic stroke)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na wazee wenye presha, kisukari, cholesterol au atrial fibrillation: mishipa kuwa ngumu na vidonge vya damu huziba mishipa ya ubongo pale hatari hizi hazijatibiwa.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Ubongo hukosa damu ghafla kwa sababu mshipa umeziba. Ni sababu kuu ya ulemavu kwa watu wazima. Ni dharura.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 65,
+  "slug": "hemorrhagic-stroke",
+  "group": "NCD",
+  "category": "STROKE",
+  "nameEn": "Hemorrhagic stroke",
+  "nameSw": "Stroke ya kutoka damu (Haemorrhagic stroke)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwake na watu wazima wenye presha kali isiyodhibitiwa: presha ya juu hudhoofisha mishipa midogo ya ubongo hadi inapasuka.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Damu inavuja ndani ya ubongo. Inahusiana sana na presha isiyodhibitiwa. Ni dharura.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 66,
+  "slug": "transient-ischemic-attack",
+  "group": "NCD",
+  "category": "STROKE",
+  "nameEn": "Transient ischemic attack (TIA)",
+  "nameSw": "Stroke ya muda mfupi (TIA)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na wazee wenye hatari za moyo na mishipa: damu kuganda kwa muda au mtiririko mdogo wa damu husababisha dalili za muda mfupi.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Dalili kama za stroke zinazotoweka baada ya muda mfupi. Ni onyo kwamba stroke kubwa inaweza kufuata, kwa hiyo nenda hospitali haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 67,
+  "slug": "peripheral-artery-disease",
+  "group": "NCD",
+  "category": "CARDIO",
+  "nameEn": "Peripheral artery disease",
+  "nameSw": "Mishipa ya miguu kuziba (Peripheral artery disease)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na wazee wenye kisukari, historia ya kuvuta sigara au presha ya muda mrefu: mishipa ya miguu hupungua.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Miguu kuuma unapotembea (claudication) na vidonda kupona polepole.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 68,
+  "slug": "dyslipidaemia",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Dyslipidaemia",
+  "nameSw": "Cholesterol nyingi (Dyslipidaemia)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na watu wanaokaa sana wanaokula vyakula vyenye mafuta mengi au vilivyosindikwa: mabadiliko ya lishe, kutofanya mazoezi na metabolic syndrome.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Mafuta kwenye damu ni mengi, yanachangia mishipa kuziba.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 69,
+  "slug": "type-2-diabetes-mellitus",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Type 2 diabetes mellitus",
+  "nameSw": "Kisukari aina ya 2 (Type 2 Diabetes)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwa miji (Nairobi, Mombasa, Kisumu, Kiambu), wenye uzito mkubwa na wazee: sukari nyingi, kukosa mazoezi, uzito na maumbile hufanya mwili kutoitikia insulini.",
+  "counties": [
+   "Nairobi",
+   "Mombasa",
+   "Kisumu",
+   "Kiambu"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Aina ya kawaida ya kisukari kwa watu wazima Kenya.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 70,
+  "slug": "type-1-diabetes-mellitus",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Type 1 diabetes mellitus",
+  "nameSw": "Kisukari aina ya 1 (Type 1 Diabetes)",
+  "ages": [
+   "SCH",
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, kwa watoto, vijana na vijana wazima: mwili unashambulia seli zinazotengeneza insulini bila kujali mjini au kijijini; tofauti ni upatikanaji wa uchunguzi na insulini kulingana na umbali wa hospitali.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mwili haufanyi insulini kabisa, kwa hiyo mtu anahitaji insulini maisha yote.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 71,
+  "slug": "diabetic-ketoacidosis",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Diabetic ketoacidosis (DKA)",
+  "nameSw": "DKA (sukari kupanda hatari, ketoacidosis)",
+  "ages": [
+   "SCH",
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Mahali kisukari kimechelewa kugunduliwa, insulini imekosekana au kurukwa, au kuna maambukizi: ukosefu wa insulini wakati wa ugonjwa husababisha asidi (ketones) kujaa mwilini.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Dharura ya kisukari kutokana na uhaba mkubwa wa insulini. Inahitaji maji na insulini hospitali haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 72,
+  "slug": "hypoglycaemia",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Hypoglycaemia",
+  "nameSw": "Sukari kushuka sana (Hypoglycaemia)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, kwa watumiaji wa insulini au dawa za sulfonylurea wenye milo isiyo ya kawaida, njaa au ugonjwa: dawa nyingi kuliko chakula na mazoezi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Sukari ya damu ikishuka sana inahitaji kurekebishwa haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 73,
+  "slug": "diabetic-retinopathy",
+  "group": "NCD",
+  "category": "EYE",
+  "nameEn": "Diabetic retinopathy",
+  "nameSw": "Macho kuathirika na kisukari (Diabetic retinopathy)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wenye kisukari cha muda mrefu au kisichodhibitiwa na ambao hawapimwi macho: sukari nyingi huharibu mishipa midogo ya retina kwa miaka.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inaweza kupunguza uwezo wa kuona bila uchunguzi na udhibiti wa kisukari.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 74,
+  "slug": "diabetic-neuropathy",
+  "group": "NCD",
+  "category": "NEURO",
+  "nameEn": "Diabetic neuropathy",
+  "nameSw": "Neva kuathirika na kisukari (Diabetic neuropathy)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote kwa watu wazima wenye kisukari cha muda mrefu au kisichodhibitiwa: sukari nyingi huumiza neva na mishipa inayozilisha.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mikono au miguu kufa ganzi, kuchoma au kuuma, na hatari ya vidonda vya miguu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 75,
+  "slug": "diabetic-foot-ulcer",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Diabetic foot ulcer",
+  "nameSw": "Kidonda cha mguu wa kisukari (Diabetic foot ulcer)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Mahali huduma ya kisukari huchelewa, watu wanatembea bila viatu au viatu vya wazi: kupoteza hisia mguuni, majeraha madogo na mzunguko mbaya wa damu husababisha vidonda visivyopona.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kidonda sugu cha mguu kutokana na neva kuathirika au damu kutofika. Kuna hatari ya maambukizi na kukatwa mguu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 76,
+  "slug": "overweight-and-obesity",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Overweight and obesity",
+  "nameSw": "Uzito mkubwa na unene (Obesity)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwa miji ya wenye uwezo zaidi (Nairobi, Kiambu, Mombasa), hasa wanawake na wanaofanya kazi ya kukaa: vyakula vyenye kalori nyingi, vinywaji vya sukari, usafiri wa magari na kutembea kidogo.",
+  "counties": [
+   "Nairobi",
+   "Kiambu",
+   "Mombasa"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Mafuta mengi mwilini yanayoongeza hatari ya presha, kisukari, kukosa pumzi usingizini na matatizo ya viungo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 77,
+  "slug": "hypothyroidism",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Hypothyroidism",
+  "nameSw": "Tezi ya shingo kufanya kazi polepole (Hypothyroidism)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kote Kenya, hasa maeneo ya ndani/milimani ambako iodini ilikuwa chini kihistoria, au kutokana na autoimmune thyroiditis: tezi haitengenezi homoni ya kutosha.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Uchovu, kuongezeka uzito, kusikia baridi na mwili kufanya kazi polepole.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 78,
+  "slug": "hyperthyroidism-thyrotoxicosis",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Hyperthyroidism / thyrotoxicosis",
+  "nameSw": "Tezi ya shingo kufanya kazi kupita kiasi (Hyperthyroidism)",
+  "ages": [
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, hasa wanawake wazima na wenye Graves' disease au toxic goitre: tezi inatengeneza homoni nyingi na kuharakisha kazi ya mwili na moyo.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Moyo kudunda kwa kasi, kupungua uzito, kusikia joto na kutetemeka.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 79,
+  "slug": "goitre-and-thyroid-nodules",
+  "group": "NCD",
+  "category": "ENDO",
+  "nameEn": "Goitre and thyroid nodules",
+  "nameSw": "Goita (Goitre) na uvimbe wa tezi",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti za ndani/nyanda za juu zenye iodini kidogo kihistoria, na watu wazima kote: iodini kidogo au uvimbe wa tezi huifanya tezi kuvimba kadri muda unavyopita.",
+  "counties": [],
+  "zones": [
+   "HIGHLAND"
+  ],
+  "aboutSw": "Tezi ya shingo kuvimba au kuwa na uvimbe. Inahitaji kupimwa utendaji wa tezi na kuangalia hatari ya saratani.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 80,
+  "slug": "bronchial-asthma",
+  "group": "NCD",
+  "category": "LUNG",
+  "nameEn": "Bronchial asthma",
+  "nameSw": "Pumu (Asthma)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji (Nairobi, Mombasa), barabara/viwanda na maeneo ya baridi na unyevu: moshi wa magari na viwanda, vumbi, ukungu, baridi, allergen na moshi huamsha pumu.",
+  "counties": [
+   "Nairobi",
+   "Mombasa"
+  ],
+  "zones": [
+   "URBAN",
+   "HIGHLAND"
+  ],
+  "aboutSw": "Njia za hewa huvimba, kuleta kupumua kwa kishindo (wheezing) na kikohozi. Hubadilika na kutibika kwa inhaler.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 81,
+  "slug": "chronic-obstructive-pulmonary-disease",
+  "group": "NCD",
+  "category": "LUNG",
+  "nameEn": "Chronic obstructive pulmonary disease (COPD)",
+  "nameSw": "COPD (ugonjwa sugu wa mapafu)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Vijijini na pembezoni mwa miji penye kupika kwa kuni au makaa, uvutaji sigara na vumbi/moshi kazini: kuvuta moshi kwa muda mrefu huharibu njia za hewa bila kurudi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Njia za hewa zinaharibika polepole, kuleta kikohozi na kupumua kwa shida.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 82,
+  "slug": "bronchiectasis",
+  "group": "NCD",
+  "category": "LUNG",
+  "nameEn": "Bronchiectasis",
+  "nameSw": "Bronchiectasis (njia za hewa kuharibika)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo ambako watu walipata nimonia au TB kali au mara nyingi bila huduma ya mapema: njia za hewa huharibika na maambukizi hujirudia.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kikohozi chenye makohozi kwa muda mrefu na maambukizi ya kifua yanayorudiarudia.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 83,
+  "slug": "interstitial-lung-disease-pulmonary-fibrosis",
+  "group": "NCD",
+  "category": "LUNG",
+  "nameEn": "Interstitial lung disease / pulmonary fibrosis",
+  "nameSw": "Mapafu kukakamaa (Pulmonary fibrosis)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Sehemu za migodi au vumbi kazini, wenye magonjwa ya autoimmune na hospitali za rufaa kote Kenya: vumbi la madini au la mimea, magonjwa ya viungo vya kinga au jeraha la awali la mapafu.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mapafu kuwa na makovu na kupumua kwa shida taratibu pamoja na kikohozi kikavu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 84,
+  "slug": "sickle-cell-disease",
+  "group": "NCD",
+  "category": "BLOOD",
+  "nameEn": "Sickle cell disease",
+  "nameSw": "Sickle cell (Seli mundu)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Hurithiwa kutoka kwa wazazi wote wawili.",
+  "whereSw": "Kaunti za ziwa magharibi (Homa Bay, Kisumu, Migori, Siaya, Busia) na pwani (Kilifi, Kwale, Lamu, Mombasa): jeni hii ilidumu zaidi kwenye maeneo yenye malaria kwa sababu ilitoa kinga fulani.",
+  "counties": [
+   "Homa Bay",
+   "Kisumu",
+   "Migori",
+   "Siaya",
+   "Busia",
+   "Kilifi",
+   "Kwale",
+   "Lamu",
+   "Mombasa"
+  ],
+  "zones": [
+   "LAKE",
+   "COAST"
+  ],
+  "aboutSw": "Maumivu makali ya mara kwa mara (crisis), upungufu wa damu na maambukizi ya mara kwa mara.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 85,
+  "slug": "iron-deficiency-anaemia",
+  "group": "NCD",
+  "category": "BLOOD",
+  "nameEn": "Iron-deficiency anaemia",
+  "nameSw": "Upungufu wa damu wa madini ya chuma (Iron-deficiency anaemia)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kula chuma kidogo, kupoteza damu (hedhi, kujifungua, minyoo ya hookworm) au malaria.",
+  "whereSw": "Pwani na magharibi, familia zisizo na chakula cha kutosha na pale minyoo na malaria ni nyingi.",
+  "counties": [],
+  "zones": [
+   "COAST",
+   "LAKE"
+  ],
+  "aboutSw": "Haemoglobin iko chini: uchovu na kuwa mweupe, hasa kwenye ulimi au viganja.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 86,
+  "slug": "megaloblastic-anaemia",
+  "group": "NCD",
+  "category": "BLOOD",
+  "nameEn": "Megaloblastic anaemia (folate / vitamin B12 deficiency)",
+  "nameSw": "Upungufu wa damu wa folate/Vitamini B12",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kula chakula chenye folate au B12 kidogo, au mwili kushindwa kuvichukua.",
+  "whereSw": "Jamii zenye uhaba wa chakula na wanaokula vyakula vya wanyama kidogo au mboga za majani chache.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kuchoka na upungufu wa damu. Upungufu wa B12 unaweza pia kuleta dalili za neva.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 87,
+  "slug": "haemolytic-anaemia-and-thalassaemias",
+  "group": "NCD",
+  "category": "BLOOD",
+  "nameEn": "Haemolytic anaemia and thalassaemias",
+  "nameSw": "Seli nyekundu kuharibiwa haraka na Thalassaemia",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": "Kurithi kasoro ya seli nyekundu au globin, maambukizi au dawa fulani.",
+  "whereSw": "Maeneo ya ziwa na pwani yenye malaria, na kote Kenya penye upungufu wa G6PD, sickle/thalassaemia trait, maambukizi au dawa zinazoharibu seli nyekundu.",
+  "counties": [],
+  "zones": [
+   "LAKE",
+   "COAST"
+  ],
+  "aboutSw": "Seli nyekundu zinaharibiwa mapema, na kusababisha upungufu wa damu na manjano.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 88,
+  "slug": "haemophilia-and-inherited-bleeding-disorders",
+  "group": "NCD",
+  "category": "BLOOD",
+  "nameEn": "Haemophilia and inherited bleeding disorders",
+  "nameSw": "Hemofilia (damu kutoganda)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "M",
+  "howSw": "Hurithiwa kwenye familia.",
+  "whereSw": "Kaunti zote, hasa wanaume; huduma ya 'factor' hupatikana zaidi hospitali kubwa za rufaa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Damu hutoka kwa muda mrefu au ndani ya viungo na misuli kwa sababu ya upungufu wa 'clotting factor'.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 89,
+  "slug": "chronic-kidney-disease",
+  "group": "NCD",
+  "category": "KIDNEY",
+  "nameEn": "Chronic kidney disease (CKD)",
+  "nameSw": "Figo kuharibika polepole (CKD)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na wazee wenye presha au kisukari, na pale maambukizi au dawa zenye sumu kwa figo hazikudhibitiwa: presha na sukari nyingi huharibu uwezo wa figo kuchuja kwa miaka.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Figo hupoteza uwezo wa kuchuja damu taratibu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 90,
+  "slug": "acute-kidney-injury",
+  "group": "NCD",
+  "category": "KIDNEY",
+  "nameEn": "Acute kidney injury (AKI)",
+  "nameSw": "Figo kushindwa ghafla (AKI)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo ya joto na ukame, au wakati wa kipindupindu/kuharisha, maambukizi makali ya damu na sumu: kupoteza maji mengi au maambukizi makali hupunguza damu kuelekea figo.",
+  "counties": [],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Figo hupoteza kazi haraka kwa sababu ya kupungukiwa maji, maambukizi, dawa zenye sumu au kizuizi.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 91,
+  "slug": "nephrotic-and-nephritic-syndromes",
+  "group": "NCD",
+  "category": "KIDNEY",
+  "nameEn": "Nephrotic and nephritic syndromes",
+  "nameSw": "Nephrotic na Nephritic syndrome (figo kuvimba)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kote Kenya baada ya maambukizi ya ngozi au koo (strep), au virusi/vimelea, au magonjwa ya autoimmune: kinga ya mwili huathiri vichujio vya figo.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mkojo wenye protini nyingi na mwili kuvimba, au mkojo wa damu, presha na figo kuathirika.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 92,
+  "slug": "kidney-stones",
+  "group": "NCD",
+  "category": "KIDNEY",
+  "nameEn": "Kidney stones (nephrolithiasis)",
+  "nameSw": "Mawe ya figo (Kidney stones)",
+  "ages": [
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo ya joto au kame na watu wanaokunywa maji kidogo: jasho na maji kidogo hufanya mkojo kuwa mzito na madini kuganda.",
+  "counties": [],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Maumivu makali ubavuni, mkojo wa damu au kuziba kwa njia ya mkojo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 93,
+  "slug": "benign-prostatic-hyperplasia",
+  "group": "NCD",
+  "category": "KIDNEY",
+  "nameEn": "Benign prostatic hyperplasia (BPH)",
+  "nameSw": "Kuvimba kwa tezi dume (BPH)",
+  "ages": [
+   "EL"
+  ],
+  "sex": "M",
+  "howSw": null,
+  "whereSw": "Kote Kenya, kwa wanaume wazee (kuanzia miaka 50): tezi hukua kadri umri unavyoongezeka, na watu wanaishi muda mrefu zaidi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Si saratani. Husababisha kukojoa mara kwa mara, kuamka usiku kukojoa na mkojo dhaifu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 94,
+  "slug": "liver-cirrhosis",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Liver cirrhosis",
+  "nameSw": "Ini kukakamaa (Liver cirrhosis)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo yenye hepatitis B/C nyingi, pombe nyingi au bilharzia/magonjwa ya metaboliki: ini hujeruhiwa kwa miaka na kujaa makovu.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Ini lina makovu mengi na linaweza kusababisha presha kubwa kwenye mshipa wa ini (portal hypertension).",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 95,
+  "slug": "metabolic-dysfunction-associated-steatotic-liver-disease",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Metabolic dysfunction-associated steatotic liver disease (MASLD)",
+  "nameSw": "Ini lenye mafuta (Fatty liver / MASLD)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwake penye unene, kisukari na cholesterol nyingi: mafuta mengi tumboni na insulini kutofanya kazi vizuri huleta mafuta kwenye ini.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Mafuta kujaa kwenye ini. Yanaweza kuendelea kuwa uvimbe na makovu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 96,
+  "slug": "peptic-ulcer-disease-and-gastritis",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Peptic ulcer disease and gastritis",
+  "nameSw": "Vidonda vya tumbo na Gastritis",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo yenye msongamano na usafi duni (maambukizi ya H. pylori), na watumiaji wa dawa za maumivu (NSAIDs), pombe au sigara: bakteria, dawa za maumivu, stress au sigara hudhoofisha kuta za tumbo.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Tumbo au utumbo mwembamba kuvimba au kuwa na vidonda, mara nyingi kutokana na H. pylori au dawa za maumivu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 97,
+  "slug": "gastroesophageal-reflux-disease",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Gastroesophageal reflux disease (GERD)",
+  "nameSw": "Kiungulia (GERD)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na watu wazito au wanaokula mlo mkubwa usiku, wanaovuta sigara, kunywa pombe au kahawa: shinikizo tumboni na kulegea kwa kifuniko cha tumbo hufanya asidi irudi kooni.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Asidi inarudi kooni, kuleta kiungulia na chakula kurudi mdomoni.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 98,
+  "slug": "irritable-bowel-syndrome",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Irritable bowel syndrome (IBS)",
+  "nameSw": "Tumbo kuvurugika (IBS)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji, wafanyakazi na wanafunzi wenye stress, vyakula fulani au waliopata kuharisha hapo awali: uhusiano wa ubongo na tumbo na mabadiliko baada ya maambukizi huchangia.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Tumbo kuuma na choo kubadilika bila ugonjwa wowote kwenye utumbo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 99,
+  "slug": "inflammatory-bowel-disease",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Inflammatory bowel disease (Crohn's and ulcerative colitis)",
+  "nameSw": "Uvimbe wa matumbo wa muda mrefu (Crohn's na Ulcerative colitis)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na hospitali za rufaa zenye endoscopy na pathology: kinga ya mwili kushambulia matumbo kwa watu wenye maumbile fulani, inayoonekana zaidi katika jamii za mijini.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Matumbo huvimba kwa muda mrefu, ikileta tumbo kuuma, kuharisha na kupungua uzito.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 100,
+  "slug": "cholelithiasis-and-cholecystitis",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Cholelithiasis and cholecystitis",
+  "nameSw": "Mawe ya nyongo (Gallstones) na nyongo kuvimba",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwake, hasa wanawake, wazee na wazito: kolesteroli nyingi kwenye nyongo na nyongo kutoa polepole husababisha mawe na uvimbe.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Tumbo la juu upande wa kulia kuuma, kichefuchefu au maambukizi ya nyongo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 101,
+  "slug": "acute-and-chronic-pancreatitis",
+  "group": "NCD",
+  "category": "GUT",
+  "nameEn": "Acute and chronic pancreatitis",
+  "nameSw": "Kongosho kuvimba (Pancreatitis)",
+  "ages": [
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo yenye pombe nyingi, mawe ya nyongo au mafuta mengi kwenye damu: mawe yakizuia njia, pombe nyingi au dawa huamsha vimeng'enya vya kongosho mapema.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maumivu makali juu ya tumbo na kongosho kushindwa kazi. Maumivu makali ya tumbo yanahitaji hospitali haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 102,
+  "slug": "epilepsy-and-seizure-disorders",
+  "group": "NCD",
+  "category": "NEURO",
+  "nameEn": "Epilepsy and seizure disorders",
+  "nameSw": "Kifafa (Epilepsy)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, zaidi pale kuna majeraha ya kuzaliwa, maambukizi ya ubongo (malaria ya ubongo/meningitis) au kuumia kichwa: kukosa oksijeni wakati wa kuzaliwa, maambukizi ya ubongo, jeraha la kichwa au sababu za kurithi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Degedege za mara kwa mara zisizo na sababu ya papo hapo. Zinatibiwa kwa dawa, ushauri wa usalama na kufuatiliwa na daktari.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 103,
+  "slug": "migraine-and-tension-type-headache",
+  "group": "NCD",
+  "category": "NEURO",
+  "nameEn": "Migraine and tension-type headache",
+  "nameSw": "Kichwa kuuma sana (Migraine na tension headache)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wanafunzi, wafanyakazi wa miji na watu wazima, hasa wanawake: stress, usingizi na milo isiyo na mpangilio, kukosa maji, kazi ya kompyuta na homoni.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Kichwa kinachodunda au kubana mara kwa mara kinachoweza kukuzuia kufanya kazi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 104,
+  "slug": "parkinson-s-disease",
+  "group": "NCD",
+  "category": "NEURO",
+  "nameEn": "Parkinson's disease",
+  "nameSw": "Ugonjwa wa Parkinson",
+  "ages": [
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wazee kote Kenya; huduma ya daktari wa neva hupatikana zaidi hospitali za rufaa mijini: seli za ubongo zinazotengeneza dopamine hupungua kwa umri.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kutetemeka, kusogea polepole, kukaza misuli na kupoteza mizani.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 105,
+  "slug": "dementia-and-alzheimer-s-disease",
+  "group": "NCD",
+  "category": "NEURO",
+  "nameEn": "Dementia and Alzheimer's disease",
+  "nameSw": "Kupoteza kumbukumbu (Dementia na Alzheimer's)",
+  "ages": [
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wazee kote Kenya, hasa wenye presha, kisukari au stroke: mabadiliko ya ubongo kwa umri na magonjwa ya mishipa yasiyotibiwa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kumbukumbu na kufikiri kupungua hadi kuathiri maisha ya kila siku.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 106,
+  "slug": "peripheral-neuropathy",
+  "group": "NCD",
+  "category": "NEURO",
+  "nameEn": "Peripheral neuropathy",
+  "nameSw": "Neva kuharibika (Peripheral neuropathy)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zenye kisukari nyingi, upungufu wa virutubisho au matumizi ya pombe/dawa fulani: sukari, upungufu wa vitamini au sumu huharibu neva za mikono na miguu.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kufa ganzi, kuchoma au udhaifu wa mikono na miguu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 107,
+  "slug": "major-depressive-disorder",
+  "group": "NCD",
+  "category": "MENTAL",
+  "nameEn": "Major depressive disorder",
+  "nameSw": "Msongo wa mawazo (Depression)",
+  "ages": [
+   "TEEN",
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Mijini na vijijini, hasa kukiwa na shida za pesa, magonjwa ya muda mrefu, kufiwa au upweke; huduma za afya ya akili ni chache.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Huzuni inayodumu, kupoteza hamu ya vitu, usingizi au hamu ya kula kubadilika na kushindwa kufanya kazi kawaida. Kama una mawazo ya kujiumiza, mwambie mtu unayemwamini au nenda hospitali mara moja.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 108,
+  "slug": "anxiety-disorders",
+  "group": "NCD",
+  "category": "MENTAL",
+  "nameEn": "Anxiety disorders",
+  "nameSw": "Wasiwasi mwingi (Anxiety na Panic)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji, mazingira ya kazi au masomo yenye presha, na jamii zenye changamoto za pesa, hali ya hewa au usalama: hofu ya kila siku na trauma huendeleza wasiwasi.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Hofu na wasiwasi uliopitiliza, na dalili za mwili kama moyo kudunda.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 109,
+  "slug": "bipolar-disorder",
+  "group": "NCD",
+  "category": "MENTAL",
+  "nameEn": "Bipolar disorder",
+  "nameSw": "Bipolar (hisia kupanda na kushuka sana)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, kwa vijana na watu wazima: husababishwa zaidi na maumbile na kemikali za ubongo, na stress, kukosa usingizi au pombe/madawa huchochea vipindi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Vipindi vya furaha au nguvu kupita kiasi (mania) vinavyobadilishana na vipindi vya huzuni.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 110,
+  "slug": "schizophrenia-and-psychotic-disorders",
+  "group": "NCD",
+  "category": "MENTAL",
+  "nameEn": "Schizophrenia and psychotic disorders",
+  "nameSw": "Skizofrenia na matatizo ya akili ya kuona/kusikia vitu (Psychosis)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, hasa vijana wazima; huduma ya dharura hupatikana zaidi hospitali za akili za kaunti na za kitaifa, hivyo umbali huathiri msaada wakati wa dharura.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kusikia au kuona vitu visivyokuwepo, imani zisizo za kweli na mawazo yasiyopangika. Inahitaji msaada wa muda mrefu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 111,
+  "slug": "alcohol-use-disorder",
+  "group": "NCD",
+  "category": "MENTAL",
+  "nameEn": "Alcohol use disorder",
+  "nameSw": "Ulevi / matumizi mabaya ya pombe (Alcohol use disorder)",
+  "ages": [
+   "TEEN",
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji, pembezoni mwa miji na baadhi ya vijiji vya nyanda za juu na pwani ambako pombe ya bei nafuu au haramu inapatikana kwa urahisi: bei nafuu, kukosa kazi, stress na tabia za marafiki huchangia.",
+  "counties": [],
+  "zones": [
+   "URBAN",
+   "HIGHLAND",
+   "COAST"
+  ],
+  "aboutSw": "Kunywa pombe kupita kiasi au kutegemea pombe, kuathiri afya, usalama na familia.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 112,
+  "slug": "tobacco-and-substance-use-disorders",
+  "group": "NCD",
+  "category": "MENTAL",
+  "nameEn": "Tobacco and substance use disorders",
+  "nameSw": "Sigara na madawa ya kulevya (Tobacco na substance use)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji mikubwa, miji ya pwani na vituo vya usafiri: madawa yanapatikana kwa urahisi zaidi, kuna mitandao ya marafiki mijini na stress.",
+  "counties": [],
+  "zones": [
+   "URBAN",
+   "COAST"
+  ],
+  "aboutSw": "Kutegemea nikotini au madawa mengine. Msaada wa kuacha na matibabu yanapatikana.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 113,
+  "slug": "osteoarthritis",
+  "group": "NCD",
+  "category": "BONE",
+  "nameEn": "Osteoarthritis",
+  "nameSw": "Maumivu ya viungo vya uzee (Osteoarthritis)",
+  "ages": [
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wazee kote Kenya na wafanyakazi wa shambani au wanaobeba mizigo mizito: cartilage ya viungo huchakaa kwa umri, kuinama/kupiga magoti mara nyingi, uzito mkubwa au jeraha la zamani.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Magoti, nyonga, uti wa mgongo au mikono kuuma na kukakamaa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 114,
+  "slug": "rheumatoid-arthritis",
+  "group": "NCD",
+  "category": "BONE",
+  "nameEn": "Rheumatoid arthritis",
+  "nameSw": "Arthritis ya kinga (Rheumatoid arthritis)",
+  "ages": [
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, watu wazima wa umri wa kazi, hasa wanawake: uvimbe wa viungo unatokana na maumbile na vichochezi vingine, si hali ya hewa tu.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Viungo vinavimba na kuuma pande zote mbili za mwili, na kukakamaa asubuhi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 115,
+  "slug": "gout",
+  "group": "NCD",
+  "category": "BONE",
+  "nameEn": "Gout",
+  "nameSw": "Gout (uric acid kujaa viungoni)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji, wenye kipato, wanaokula nyama au kunywa pombe nyingi, na wenye matatizo ya figo/metaboliki: chakula chenye purine, pombe, sukari, uzito au figo kutoa uric acid kidogo.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Kiungo (mara nyingi kidole gumba cha mguu) kuvimba na kuuma sana ghafla.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 116,
+  "slug": "systemic-lupus-erythematosus",
+  "group": "NCD",
+  "category": "BONE",
+  "nameEn": "Systemic lupus erythematosus (SLE)",
+  "nameSw": "Lupus (SLE)",
+  "ages": [
+   "AD"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": "Kaunti zote, hasa wanawake wenye umri wa kuzaa; uchunguzi hupatikana zaidi mijini: kinga ya mwili kushambulia viungo vingi kutokana na maumbile, homoni na mazingira.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kinga ya mwili inashambulia viungo, ngozi, figo na damu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 117,
+  "slug": "osteoporosis",
+  "group": "NCD",
+  "category": "BONE",
+  "nameEn": "Osteoporosis",
+  "nameSw": "Mifupa kuwa dhaifu (Osteoporosis)",
+  "ages": [
+   "EL"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": "Wanawake waliokoma hedhi, wazee, wenye kalsiamu au vitamini D kidogo na waliotumia steroid kwa muda mrefu: homoni kupungua, kutosogea na dawa hupunguza uzito wa mifupa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mifupa inakuwa dhaifu na kuvunjika kirahisi (nyonga, uti wa mgongo au kiganja).",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 118,
+  "slug": "chronic-low-back-pain",
+  "group": "NCD",
+  "category": "BONE",
+  "nameEn": "Chronic low back pain",
+  "nameSw": "Maumivu sugu ya mgongo (Chronic low back pain)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wakulima, vibarua, madereva na wafanyakazi wa ofisini: kuinama na kubeba mizigo, kukaa sana, mwili kutofanya mazoezi na uti wa mgongo kuchakaa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maumivu ya sehemu ya chini ya mgongo yanayodumu na kuathiri kazi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 119,
+  "slug": "atopic-eczema",
+  "group": "NCD",
+  "category": "SKIN",
+  "nameEn": "Atopic eczema (dermatitis)",
+  "nameSw": "Ukurutu (Atopic eczema)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na maeneo kavu au baridi kote Kenya: vumbi, uchafuzi wa hewa, hewa kavu na historia ya familia ya pumu au mzio huchochea.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Ngozi yenye kuwasha na kuvimba mara kwa mara.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 120,
+  "slug": "psoriasis",
+  "group": "NCD",
+  "category": "SKIN",
+  "nameEn": "Psoriasis",
+  "nameSw": "Psoriasis (mabaka ya ngozi yenye magamba)",
+  "ages": [
+   "TEEN",
+   "AD"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, kwa vijana na watu wazima: kinga ya mwili inasababisha seli za ngozi kukua haraka kutokana na maumbile, stress, maambukizi au jeraha la ngozi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mabaka yenye magamba kwenye ngozi, kucha au kichwa, yanayoweza kuambatana na arthritis.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 121,
+  "slug": "cataract",
+  "group": "NCD",
+  "category": "EYE",
+  "nameEn": "Cataract",
+  "nameSw": "Mtoto wa jicho (Cataract)",
+  "ages": [
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wazee kote Kenya, hasa maeneo ya jua kali, ukame na vumbi: umri ndiyo sababu kuu, na jua kali, kisukari au jeraha la jicho huongeza kasi.",
+  "counties": [],
+  "zones": [
+   "ASAL"
+  ],
+  "aboutSw": "Lenzi ya jicho kuwa na ukungu, kuona kunafifia taratibu bila maumivu. Inatibika kwa upasuaji.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 122,
+  "slug": "glaucoma",
+  "group": "NCD",
+  "category": "EYE",
+  "nameEn": "Glaucoma",
+  "nameSw": "Glaucoma (presha ya jicho)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wazee kote Kenya na wenye historia ya familia au presha ya juu ya jicho: neva ya jicho huharibika kimya kimya bila kupimwa mapema.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Uwezo wa kuona unapotea bila kurudi, kuanzia pembeni kuelekea katikati.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 123,
+  "slug": "refractive-errors",
+  "group": "NCD",
+  "category": "EYE",
+  "nameEn": "Refractive errors",
+  "nameSw": "Macho kuona vibaya (Refractive errors)",
+  "ages": [
+   "SCH",
+   "TEEN",
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wanafunzi, wafanyakazi na wazee mijini na vijijini: macho kushindwa kulenga vizuri (myopia, hyperopia, astigmatism) na presbyopia ya uzee. Miwani ni ngumu kupata vijijini.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kuona ukungu kunakosahihishwa kwa miwani au lenzi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 124,
+  "slug": "chronic-otitis-media-and-hearing-loss",
+  "group": "NCD",
+  "category": "EAR_MOUTH",
+  "nameEn": "Chronic otitis media and hearing loss",
+  "nameSw": "Sikio kutoa usaha na kupoteza kusikia (Chronic otitis media)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo yenye maambukizi ya sikio ya utotoni, msongamano, moshi au huduma ndogo ya ENT: maambukizi ya sikio yasiyotibiwa, utando wa sikio kutoboka, kelele, umri au dawa fulani huharibu kusikia.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Sikio kuvimba au kutoa usaha kwa muda mrefu na kusikia kupungua.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 125,
+  "slug": "dental-caries-and-periodontal-disease",
+  "group": "NCD",
+  "category": "EAR_MOUTH",
+  "nameEn": "Dental caries and periodontal disease",
+  "nameSw": "Meno kuoza na magonjwa ya fizi (Dental caries na periodontal disease)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwa miji (sukari nyingi kwenye vitafunio/vinywaji), maeneo yenye huduma ya meno kidogo na wanaotumia tumbaku: sukari hulisha bakteria wa kinywani, na plaque, usafi duni na tumbaku huharibu fizi.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Meno kuoza na fizi kuvimba, kuharibu hadi mfupa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 126,
+  "slug": "breast-cancer",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Breast cancer",
+  "nameSw": "Saratani ya matiti (Breast cancer)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": "Miji (Nairobi, Kiambu, Mombasa, Kisumu) na wanawake kote Kenya: vihatarishi vya uzazi na mtindo wa maisha, na kuchelewa kufika hospitali pale uchunguzi ni mdogo.",
+  "counties": [
+   "Nairobi",
+   "Kiambu",
+   "Mombasa",
+   "Kisumu"
+  ],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Saratani inayoongoza kwa wanawake Kenya. Kugundua mapema kupitia uchunguzi kunaongeza nafasi ya kupona.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 127,
+  "slug": "cervical-cancer",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Cervical cancer",
+  "nameSw": "Saratani ya shingo ya kizazi (Cervical cancer)",
+  "ages": [
+   "AD"
+  ],
+  "sex": "F",
+  "howSw": "Husababishwa na virusi vya HPV vinavyoendelea mwilini kwa muda mrefu.",
+  "whereSw": "Kote Kenya. Hatari ni kubwa pale HPV inabaki, HIV ni nyingi au uchunguzi na chanjo ya HPV ni ndogo: HPV ya muda mrefu, hasa kwa wenye HIV na kuchelewa kuchunguzwa, hubadilisha seli za shingo ya kizazi.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Sababu kuu ya saratani na vifo vya saratani kwa wanawake Kenya. Kuchunguzwa mapema na chanjo ya HPV kunakinga.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 128,
+  "slug": "prostate-cancer",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Prostate cancer",
+  "nameSw": "Saratani ya tezi dume (Prostate cancer)",
+  "ages": [
+   "EL"
+  ],
+  "sex": "M",
+  "howSw": null,
+  "whereSw": "Wanaume wazee (kuanzia miaka 50) kote Kenya, ikigunduliwa zaidi mijini na hospitali za rufaa ambako PSA na biopsy hupatikana: hatari huongezeka kwa umri na kiwango cha vipimo huathiri idadi inayoonekana.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mara nyingi huleta matatizo ya kukojoa, au hugunduliwa kwa PSA au uchunguzi wa daktari.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 129,
+  "slug": "oesophageal-cancer",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Oesophageal cancer",
+  "nameSw": "Saratani ya umio (Oesophageal cancer)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Rift Valley, maeneo ya kilimo ya magharibi na nyanda za juu, na wazee kote Kenya: huhusishwa na kunywa/kula vitu vya moto sana, mycotoxins, moshi wa ndani, pombe na tumbaku.",
+  "counties": [],
+  "zones": [
+   "RIFT",
+   "WESTERN_HIGHLAND",
+   "HIGHLAND"
+  ],
+  "aboutSw": "Saratani ya mfumo wa chakula iliyo ya kawaida Kenya: kumeza kunakuwa kugumu taratibu na uzito hupungua.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 130,
+  "slug": "colorectal-cancer",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Colorectal cancer",
+  "nameSw": "Saratani ya utumbo mpana na njia ya haja kubwa (Colorectal cancer)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na pembezoni mwake: nyama nyekundu au iliyosindikwa kwa wingi, nyuzinyuzi kidogo, uzito na kukaa sana.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Damu kwenye choo, mabadiliko ya choo, upungufu wa damu au kuziba kwa utumbo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 131,
+  "slug": "gastric-cancer",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Gastric (stomach) cancer",
+  "nameSw": "Saratani ya tumbo (Gastric cancer)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo yenye H. pylori nyingi, vyakula vya chumvi au vya kuvuta moshi, au gastritis ya muda mrefu: uvimbe wa muda mrefu wa H. pylori, chumvi na nitrosamine kwenye chakula, na sigara huchangia.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani ya ukuta wa tumbo inayohusiana na H. pylori, mlo na gastritis ya muda mrefu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 132,
+  "slug": "hepatocellular-carcinoma",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Hepatocellular carcinoma (liver cancer)",
+  "nameSw": "Saratani ya ini (Liver cancer / HCC)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo yenye hepatitis B/C nyingi, aflatoxin kwenye nafaka zilizohifadhiwa vibaya au cirrhosis: homa ya ini ya muda mrefu, ini kukakamaa na aflatoxin hubadilisha seli za ini.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mara nyingi hutokana na hepatitis B/C ya muda mrefu au ini kukakamaa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 133,
+  "slug": "lung-cancer",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Lung cancer",
+  "nameSw": "Saratani ya mapafu (Lung cancer)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji na maeneo ya viwanda yenye uchafuzi wa hewa, wavutaji sigara na nyumba zenye moshi mwingi: kemikali kutoka tumbaku, hewa chafu na moshi wa ndani huharibu njia za hewa.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Uvimbe mbaya wa mapafu unaohusiana na tumbaku, uchafuzi wa hewa au kazi hatarishi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 134,
+  "slug": "leukaemias",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Leukaemias",
+  "nameSw": "Saratani ya damu (Leukaemia)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zote, kwa watoto na watu wazima; matibabu hupatikana zaidi hospitali za rufaa. Husababishwa na mabadiliko ya jeni, mazingira au matibabu ya awali, si hali ya hewa ya eneo.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani ya seli za damu zinazotengenezwa kwenye uboho (aina kali au sugu).",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 135,
+  "slug": "non-hodgkin-and-hodgkin-lymphomas",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Non-Hodgkin and Hodgkin lymphomas",
+  "nameSw": "Saratani ya tezi (Lymphoma)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kote Kenya, na hatari kubwa ya non-Hodgkin pale HIV au virusi kama EBV vipo: kinga kuvurugika, maambukizi ya virusi ya muda mrefu na mabadiliko ya jeni.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Tezi kuvimba bila maumivu, homa, kutokwa jasho usiku na kupungua uzito.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 136,
+  "slug": "ovarian-and-endometrial-cancers",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Ovarian and endometrial cancers",
+  "nameSw": "Saratani ya ovari na ya ukuta wa mfuko wa uzazi",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": "Wanawake wazima kote Kenya (ya ukuta wa mfuko wa uzazi zaidi baada ya kukoma hedhi au kwa wazito); huduma maalum hupatikana hospitali kubwa.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani za ovari au ukuta wa mfuko wa uzazi zinazohitaji kuonekana na mtaalamu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 137,
+  "slug": "bladder-and-renal-cancers",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Bladder and renal cancers",
+  "nameSw": "Saratani ya kibofu cha mkojo na figo",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Wazee kote Kenya, wavutaji sigara, wanaoathirika na bilharzia (hasa pwani) na wanaofanya kazi na kemikali: tumbaku, kuvimba kwa muda mrefu kwa njia ya mkojo (kama bilharzia) na kemikali huchangia.",
+  "counties": [],
+  "zones": [
+   "COAST"
+  ],
+  "aboutSw": "Mkojo wa damu bila maumivu, maumivu ya ubavu au uvimbe.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 138,
+  "slug": "head-and-neck-cancers",
+  "group": "NCD",
+  "category": "CANCER",
+  "nameEn": "Head and neck cancers (oral, nasopharyngeal, laryngeal)",
+  "nameSw": "Saratani ya kichwa na shingo (mdomo, pua-koo, sanduku la sauti)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Watu wazima wanaotumia tumbaku, pombe au kutafuna/kuvuta vitu vya kitamaduni kwa wingi, na wenye virusi vya HPV au EBV.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani za mdomo, koo na sanduku la sauti.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 139,
+  "slug": "polycythaemia-vera-and-myeloproliferative-neoplasms",
+  "group": "NCD",
+  "category": "BLOOD",
+  "nameEn": "Polycythaemia vera and myeloproliferative neoplasms",
+  "nameSw": "Magonjwa ya uboho yanayotengeneza damu nyingi (Polycythaemia vera na MPN)",
+  "ages": [
+   "AD",
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Watu wazima kote Kenya; wataalamu wa damu hupatikana zaidi hospitali kubwa za rufaa: mabadiliko ya jeni (JAK2) kwenye uboho husababisha kuzalisha seli nyingi mno.",
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Damu kuwa nzito au seli kuongezeka, hatari ya damu kuganda na wengu kuvimba.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 140,
+  "slug": "chronic-urticaria-and-severe-allergic-reactions",
+  "group": "NCD",
+  "category": "ALLERGY",
+  "nameEn": "Chronic urticaria and severe allergic reactions",
+  "nameSw": "Mzio mkali na vipele vya kuwasha (Urticaria na anaphylaxis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Miji, na watu wenye mzio wa chakula, dawa au wadudu: kemikali ya histamine hutolewa mwilini kutokana na allergen, dawa, maambukizi au vichochezi vya mwili.",
+  "counties": [],
+  "zones": [
+   "URBAN"
+  ],
+  "aboutSw": "Vipele vinavyowasha au uvimbe wa ngozi. Mzio mkali unaweza kuhatarisha maisha: nenda hospitali haraka ukipata kupumua kwa shida au uso/koo kuvimba.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 141,
+  "slug": "hiv-associated-pulmonary-tuberculosis",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "HIV-associated pulmonary tuberculosis",
+  "nameSw": "TB ya mapafu kwa wanaoishi na HIV",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti za magharibi zenye HIV nyingi na miji (Nairobi, Mombasa): TB nyingi, msongamano na kinga iliyoshuka kutokana na HIV huongeza hatari ya TB ya mapafu.",
+  "counties": [
+   "Nairobi",
+   "Mombasa"
+  ],
+  "zones": [
+   "LAKE",
+   "URBAN"
+  ],
+  "aboutSw": "Ni ugonjwa nyemelezi unaoongoza. Unatibiwa kwa pamoja na kuanza na kuratibu dawa za ARV.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 142,
+  "slug": "disseminated-and-extrapulmonary-tb",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Disseminated and extrapulmonary TB (in HIV)",
+  "nameSw": "TB iliyosambaa na TB nje ya mapafu kwa wenye HIV",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Maeneo yenye HIV nyingi pamoja na kuchelewa kupima au kufika hospitali: kinga dhaifu (CD4 chini) huruhusu vijidudu vya TB kusambaa nje ya mapafu.",
+  "counties": [],
+  "zones": [
+   "LAKE",
+   "URBAN"
+  ],
+  "aboutSw": "TB ya tezi, pleura, miliary au ya uti wa mgongo. Hutokea zaidi CD4 ikiwa chini.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 143,
+  "slug": "pneumocystis-pneumonia",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Pneumocystis pneumonia (PCP)",
+  "nameSw": "Nimonia ya PCP (Pneumocystis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kote Kenya kwa watu wenye HIV ya hali ya juu (CD4 chini) ambao hawatumii kinga ya dawa au ARV: kinga ya mwili ikishuka sana, vijidudu vya fangasi huzaliana kwenye mapafu.",
+  "counties": [],
+  "zones": [
+   "ALL"
+  ],
+  "aboutSw": "Nimonia ya fangasi inayosababisha kukohoa kikavu na mwili kukosa oksijeni.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 144,
+  "slug": "cryptococcal-meningitis",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Cryptococcal meningitis",
+  "nameSw": "Homa ya uti wa mgongo ya fangasi (Cryptococcal meningitis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kaunti zenye HIV nyingi au kuchelewa kugundua HIV na kuacha ARV: fangasi anayevutwa hewani husambaa hadi ubongo CD4 ikishuka sana bila ARV kwa wakati, kupimwa au kinga ya awali.",
+  "counties": [],
+  "zones": [
+   "LAKE",
+   "URBAN"
+  ],
+  "aboutSw": "Hatari kwa maisha: kichwa kuuma, homa na kuchanganyikiwa kwa watu wenye CD4 ya chini sana. Ni dharura.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 145,
+  "slug": "cerebral-toxoplasmosis",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Cerebral toxoplasmosis",
+  "nameSw": "Toxoplasmosis ya ubongo",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kote Kenya kwa watu wenye HIV ya hali ya juu waliokuwa na vijidudu hivi: vijidudu vilivyolala kwenye ubongo huamka CD4 ikishuka bila cotrimoxazole ya kinga au ARV.",
+  "counties": [],
+  "zones": [
+   "ALL"
+  ],
+  "aboutSw": "Maambukizi ya ubongo yanayosababisha udhaifu wa upande mmoja, kichwa kuuma, degedege au kuchanganyikiwa.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 146,
+  "slug": "oral-and-oesophageal-candidiasis",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Oral and oesophageal candidiasis",
+  "nameSw": "Fangasi mdomoni na kooni (Thrush)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": "Kote Kenya kwa watu wenye HIV isiyodhibitiwa, CD4 chini, au waliotumia antibiotics/steroids hivi karibuni: kinga ya utando wa mdomo ikidhoofika, fangasi wa kawaida mwilini hukua kupita kiasi.",
+  "counties": [],
+  "zones": [
+   "ALL"
+  ],
+  "aboutSw": "Mabaka meupe mdomoni, kuuma au kumeza kuuma.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 147,
+  "slug": "herpes-zoster",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Herpes zoster (shingles)",
+  "nameSw": "Shingles (Herpes zoster)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Vipele vyenye maumivu upande mmoja wa mwili, vinavyosababishwa na virusi vya tetekuwanga kuamka tena. Vinaweza kuacha maumivu ya muda mrefu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 148,
+  "slug": "chronic-hiv-associated-diarrhoea",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Chronic HIV-associated diarrhoea",
+  "nameSw": "Kuharisha kwa muda mrefu kwa wenye HIV",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kuharisha kunakodumu kutokana na vijidudu kama Cryptosporidium, microsporidia au bakteria.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 149,
+  "slug": "cmv-retinitis-and-disease",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "CMV retinitis and disease",
+  "nameSw": "CMV (virusi vinavyoshambulia macho na tumbo)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maambukizi nyemelezi ya virusi yanayoweza kuhatarisha kuona au kuathiri tumbo na mwili kwa CD4 ya chini.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 150,
+  "slug": "non-tuberculous-mycobacterial-infection",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Non-tuberculous mycobacterial (NTM) infection",
+  "nameSw": "Maambukizi ya NTM (mfano MAC)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maambukizi ya bakteria wa jamii ya TB ambao si TB, kama Mycobacterium avium complex, kwa watu wenye HIV ya hali ya juu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 151,
+  "slug": "histoplasmosis-and-talaromycosis",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Histoplasmosis and talaromycosis (endemic mycoses)",
+  "nameSw": "Fangasi za mwili mzima (Histoplasmosis na Talaromycosis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Homa ya muda mrefu, damu kushuka, vidonda vya ngozi au viungo kuathirika.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 152,
+  "slug": "kaposi-s-sarcoma",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Kaposi's sarcoma",
+  "nameSw": "Kaposi's sarcoma",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Uvimbe wa mishipa unaohusiana na virusi vya HHV-8: mabaka ya zambarau kwenye ngozi, mdomo au ndani ya mwili.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 153,
+  "slug": "hiv-associated-invasive-cervical-cancer",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "HIV-associated invasive cervical cancer",
+  "nameSw": "Saratani ya shingo ya kizazi kwa wanawake wenye HIV",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inasababishwa na HPV. Wanawake wenye HIV wanahitaji kuchunguzwa mara kwa mara na kutibiwa mapema.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 154,
+  "slug": "aids-related-non-hodgkin-lymphoma",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "AIDS-related non-Hodgkin lymphoma",
+  "nameSw": "Saratani ya tezi inayohusiana na Ukimwi (NHL)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani kali ya tezi inayotokea kwa wenye HIV na inahitaji huduma ya wataalamu wa saratani.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 155,
+  "slug": "hiv-associated-nephropathy",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "HIV-associated nephropathy (HIVAN)",
+  "nameSw": "Figo kuathirika na HIV (HIVAN)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Ugonjwa wa figo unaosababishwa na HIV: protini kwenye mkojo na figo kushindwa taratibu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 156,
+  "slug": "hiv-associated-anaemia-and-cytopenias",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "HIV-associated anaemia and cytopenias",
+  "nameSw": "Upungufu wa damu na seli za damu kwa wenye HIV",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Seli nyekundu, nyeupe au sahani kupungua kwa sababu ya uvimbe wa muda mrefu, maambukizi nyemelezi au athari kwenye uboho.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 157,
+  "slug": "hiv-associated-neurocognitive-disorder",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "HIV-associated neurocognitive disorder",
+  "nameSw": "Kumbukumbu na kufikiri kuathirika na HIV (HAND)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mabadiliko ya kufikiri, kusogea au hisia yanayohusiana na HIV kuathiri ubongo au magonjwa mengine yanayoambatana.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 158,
+  "slug": "immune-reconstitution-inflammatory-syndrome",
+  "group": "HIV",
+  "category": "HIV_OI",
+  "nameEn": "Immune reconstitution inflammatory syndrome (IRIS)",
+  "nameSw": "IRIS (kinga kuamka kwa fujo baada ya kuanza ARV)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Baada ya kuanza ARV, kinga hupona na inaweza kusababisha uvimbe au dalili kuzidi kwa muda. Ona daktari ukiona hivyo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 159,
+  "slug": "metastatic-breast-cancer",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Metastatic breast cancer",
+  "nameSw": "Saratani ya matiti iliyosambaa",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani ya matiti imesambaa hadi mifupa, mapafu, ini au ubongo. Inahitaji dawa za mwili mzima na kudhibiti dalili.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 160,
+  "slug": "locally-advanced-and-metastatic-cervical-cancer",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Locally advanced and metastatic cervical cancer",
+  "nameSw": "Saratani ya shingo ya kizazi iliyoendelea au kusambaa",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Hatua ya juu inayosababisha kutokwa damu isiyo ya kawaida, maumivu ya nyonga au kuziba kwa mkojo/figo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 161,
+  "slug": "metastatic-prostate-cancer",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Metastatic prostate cancer",
+  "nameSw": "Saratani ya tezi dume iliyosambaa",
+  "ages": [
+   "EL"
+  ],
+  "sex": "M",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mara nyingi imefika kwenye mifupa, ikileta maumivu na matatizo ya kukojoa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 162,
+  "slug": "advanced-oesophageal-squamous-cell-carcinoma-adenocarcinoma",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Advanced oesophageal squamous cell carcinoma/adenocarcinoma",
+  "nameSw": "Saratani ya umio iliyoendelea",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kumeza kunakuwa kugumu sana, utapiamlo na matatizo kwenye njia ya hewa.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 163,
+  "slug": "colorectal-adenocarcinoma",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Colorectal adenocarcinoma",
+  "nameSw": "Saratani ya utumbo mpana (Colorectal adenocarcinoma)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inahitaji kupimwa hatua, upasuaji, chemotherapy na huduma baada ya matibabu, ikiwemo stoma.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 164,
+  "slug": "burkitt-lymphoma",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Burkitt lymphoma",
+  "nameSw": "Burkitt lymphoma",
+  "ages": [
+   "U5",
+   "SCH"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani ya tezi inayokua haraka kwa watoto na wenye kinga dhaifu. Hujibu chemotherapy ikianza mapema.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 165,
+  "slug": "acute-lymphoblastic-and-myeloid-leukaemias",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Acute lymphoblastic and myeloid leukaemias",
+  "nameSw": "Saratani kali ya damu (ALL na AML)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani kali za damu zinazohitaji chemotherapy nzito na msaada wa damu na kinga dhidi ya maambukizi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 166,
+  "slug": "multiple-myeloma",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Multiple myeloma",
+  "nameSw": "Multiple myeloma",
+  "ages": [
+   "EL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Saratani ya seli za plasma: mifupa kuharibika, kalsiamu kupanda, upungufu wa damu na figo kuathirika.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 167,
+  "slug": "retinoblastoma",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Retinoblastoma",
+  "nameSw": "Saratani ya jicho kwa watoto (Retinoblastoma)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mboni ya jicho kuonekana nyeupe (leukocoria) au jicho kuangalia pembeni. Kugundua mapema huokoa jicho na maisha, mpeleke mtoto hospitali haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 168,
+  "slug": "wilms-tumour",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Wilms tumour (nephroblastoma)",
+  "nameSw": "Saratani ya figo kwa watoto (Wilms tumour)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Uvimbe wa tumbo kwa mtoto mdogo, mara nyingi huonekana kama uvimbe tumboni.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 169,
+  "slug": "chemotherapy-induced-febrile-neutropenia",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Chemotherapy-induced febrile neutropenia",
+  "nameSw": "Homa baada ya chemotherapy (Febrile neutropenia)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Homa wakati seli nyeupe za damu ziko chini baada ya chemotherapy. Ni dharura inayohitaji antibiotics haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 170,
+  "slug": "cancer-related-anaemia-and-thrombocytopenia",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Cancer-related anaemia and thrombocytopenia",
+  "nameSw": "Upungufu wa damu na sahani kwa wagonjwa wa saratani",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Haemoglobin au platelets kushuka kwa sababu ya saratani kwenye uboho, kutokwa damu au matibabu ya chemo/mionzi.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 171,
+  "slug": "cancer-cachexia-and-malnutrition",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Cancer cachexia and malnutrition",
+  "nameSw": "Kukonda sana kwa wagonjwa wa saratani (Cachexia)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kupungua uzito bila kukusudia, misuli kuisha na kukosa hamu ya kula, hali inayopunguza uwezo wa kustahimili matibabu.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 172,
+  "slug": "chronic-cancer-pain",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Chronic cancer pain",
+  "nameSw": "Maumivu sugu ya saratani",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maumivu kutokana na uvimbe au matibabu. Yanahitaji mpango wa dawa za maumivu na huduma ya palliative.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 173,
+  "slug": "radiation-induced-mucositis-and-dermatitis",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Radiation-induced mucositis and dermatitis",
+  "nameSw": "Mdomo na ngozi kuuma baada ya mionzi (Radiation mucositis na dermatitis)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mdomo, utumbo au ngozi iliyopigwa mionzi huvimba na kuuma wakati wa radiotherapy.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 174,
+  "slug": "cancer-associated-venous-thromboembolism",
+  "group": "CANCER_PATIENTS",
+  "category": "ONC_CARE",
+  "nameEn": "Cancer-associated venous thromboembolism",
+  "nameSw": "Damu kuganda kwa wagonjwa wa saratani (DVT/PE)",
+  "ages": [
+   "ALL"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Damu kuganda kwenye mishipa ya miguu (DVT) au mapafu (PE) kwa sababu ya saratani, kutosogea au catheter.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 175,
+  "slug": "severe-pneumonia-in-under-fives",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Severe pneumonia in under-fives",
+  "nameSw": "Nimonia kali kwa watoto chini ya miaka 5",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Muuaji mkuu wa watoto wadogo. Dalili ni kupumua haraka au kifua kuvuta ndani. Mpeleke mtoto hospitali haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 176,
+  "slug": "acute-dehydrating-diarrhoea",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Acute dehydrating diarrhoea",
+  "nameSw": "Kuharisha kunakopoteza maji kwa watoto (Dehydrating diarrhoea)",
+  "ages": [
+   "NB",
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maji na chumvi hupotea haraka mwilini. Hutibiwa kwa ORS, zinc na kuendelea kulisha mtoto. Mtoto akizidiwa mpeleke hospitali.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 177,
+  "slug": "severe-malaria-in-children-under-five",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Severe malaria in children under five",
+  "nameSw": "Malaria kali kwa watoto chini ya miaka 5",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inaweza kuendelea haraka kuwa malaria ya ubongo, upungufu mkubwa wa damu au kushindwa kupumua, hasa maeneo yenye malaria nyingi.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 178,
+  "slug": "severe-acute-malnutrition",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Severe acute malnutrition (SAM)",
+  "nameSw": "Utapiamlo mkali (SAM): marasmus na kwashiorkor",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kukonda sana au mwili kuvimba kwa sababu ya utapiamlo. Inahitaji chakula cha tiba na huduma ya hospitali.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 179,
+  "slug": "moderate-acute-malnutrition-and-stunting",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Moderate acute malnutrition and stunting",
+  "nameSw": "Utapiamlo wa kadiri na kudumaa (MAM na Stunting)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Lishe duni ya muda mrefu inayozuia mtoto kukua urefu, kupunguza kinga na ukuaji wa ubongo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 180,
+  "slug": "prematurity-and-low-birth-weight-complications",
+  "group": "UNDER_FIVE",
+  "category": "NEWBORN",
+  "nameEn": "Prematurity and low birth weight complications",
+  "nameSw": "Mtoto kuzaliwa kabla ya muda au uzito mdogo (Njiti)",
+  "ages": [
+   "NB"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Matatizo ya kupumua, baridi, kulisha kwa shida na maambukizi kwa watoto njiti au wadogo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 181,
+  "slug": "neonatal-sepsis-and-omphalitis",
+  "group": "UNDER_FIVE",
+  "category": "NEWBORN",
+  "nameEn": "Neonatal sepsis and omphalitis",
+  "nameSw": "Maambukizi ya damu na kitovu kwa mtoto mchanga (Neonatal sepsis)",
+  "ages": [
+   "NB"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maambukizi ya damu au kitovu ndani ya siku 28 za kwanza za maisha. Yanahitaji antibiotics haraka.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 182,
+  "slug": "birth-asphyxia-neonatal-encephalopathy",
+  "group": "UNDER_FIVE",
+  "category": "NEWBORN",
+  "nameEn": "Birth asphyxia / neonatal encephalopathy",
+  "nameSw": "Mtoto kukosa hewa wakati wa kuzaliwa (Birth asphyxia)",
+  "ages": [
+   "NB"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mtoto kukosa oksijeni wakati wa kuzaliwa. Anahitaji kufufuliwa na mtaalamu na huduma ya ubongo baadaye.",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 183,
+  "slug": "neonatal-jaundice",
+  "group": "UNDER_FIVE",
+  "category": "NEWBORN",
+  "nameEn": "Neonatal jaundice",
+  "nameSw": "Manjano ya mtoto mchanga (Neonatal jaundice)",
+  "ages": [
+   "NB"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Bilirubin nyingi kwa mtoto mchanga. Ikiwa kali sana bila phototherapy inaweza kuharibu ubongo (kernicterus).",
+  "urgent": true,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 184,
+  "slug": "congenital-anomalies-birth-defects",
+  "group": "UNDER_FIVE",
+  "category": "NEWBORN",
+  "nameEn": "Congenital anomalies / birth defects",
+  "nameSw": "Kasoro za kuzaliwa (Congenital anomalies)",
+  "ages": [
+   "NB",
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Hali za umbo au maumbile zilizopo tangu kuzaliwa (mfano neural tube au moyo) zinazohitaji kugunduliwa mapema.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 185,
+  "slug": "paediatric-hiv-and-vertical-transmission",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Paediatric HIV and vertical transmission",
+  "nameSw": "HIV kwa watoto na maambukizi kutoka kwa mama",
+  "ages": [
+   "NB",
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mtoto anapaswa kupimwa mapema (early infant diagnosis), kuanza ARV haraka na kupewa cotrimoxazole ya kinga.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 186,
+  "slug": "paediatric-tuberculosis",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Paediatric tuberculosis",
+  "nameSw": "TB kwa watoto",
+  "ages": [
+   "U5",
+   "SCH"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mara nyingi vijidudu ni vichache au iko nje ya mapafu. Hutokana na kuishi na mtu mwenye TB nyumbani, na dawa hupimwa kulingana na uzito wa mtoto.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 187,
+  "slug": "childhood-measles",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Childhood measles",
+  "nameSw": "Surua kwa watoto (Childhood measles)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inaweza kusababisha nimonia, kuharisha, vidonda kwenye jicho au uvimbe wa ubongo. Chanjo ya surua inakinga.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 188,
+  "slug": "rsv-bronchiolitis-in-infants",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "RSV bronchiolitis in infants",
+  "nameSw": "RSV bronchiolitis kwa watoto wachanga",
+  "ages": [
+   "NB",
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Chanzo cha kawaida cha kupumua kwa kishindo, kushindwa kulisha na kulazwa hospitali kwa watoto chini ya mwaka mmoja.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 189,
+  "slug": "acute-otitis-media-in-young-children",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Acute otitis media in young children",
+  "nameSw": "Sikio kuuma kwa watoto (Acute otitis media)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Maambukizi ya sikio la kati: sikio kuuma, homa au mtoto kulia sana. Yakijirudia yanaweza kuathiri kusikia.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 190,
+  "slug": "iron-deficiency-and-malarial-anaemia-in-under-fives",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Iron-deficiency and malarial anaemia in under-fives",
+  "nameSw": "Upungufu wa damu kwa watoto (chuma na malaria)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mtoto kuwa mweupe, mchovu na kukua vibaya. Ikiwa kali inaweza kuathiri moyo, na matibabu hutegemea chanzo.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 191,
+  "slug": "rickets-and-vitamin-d-calcium-deficiency",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Rickets and vitamin D / calcium deficiency",
+  "nameSw": "Rickets (mifupa laini kwa watoto, upungufu wa Vitamini D/Calcium)",
+  "ages": [
+   "U5",
+   "SCH"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mifupa inashindwa kuimarika: maumivu ya mifupa, miguu kupinda au kukua polepole.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 192,
+  "slug": "paediatric-sickle-cell-vaso-occlusive-crisis-and-dactylitis",
+  "group": "UNDER_FIVE",
+  "category": "CHILD",
+  "nameEn": "Paediatric sickle cell vaso-occlusive crisis and dactylitis",
+  "nameSw": "Sickle cell kwa watoto (crisis na dactylitis)",
+  "ages": [
+   "U5"
+  ],
+  "sex": "ALL",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mikono au miguu kuvimba na kuuma, au maumivu ya kifua na viungo kwa watoto wadogo wenye sickle cell.",
+  "urgent": false,
+  "provenance": "PDF",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 193,
+  "slug": "malaria-in-pregnancy",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Malaria in pregnancy",
+  "nameSw": "Malaria wakati wa ujauzito",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": "Maeneo yenye malaria nyingi (ziwa na pwani) na kote Kenya.",
+  "counties": [],
+  "zones": [
+   "LAKE",
+   "COAST"
+  ],
+  "aboutSw": "Mama mjamzito huathirika zaidi na malaria, na inaweza kuumiza mama na mtoto. Pima na utibiwe hospitali mapema; clinic ya wajawazito (ANC) inatoa kinga.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 194,
+  "slug": "anaemia-in-pregnancy",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Anaemia in pregnancy",
+  "nameSw": "Upungufu wa damu wakati wa ujauzito",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Damu kuwa kidogo: uchovu na kuwa mweupe. Huongeza hatari wakati wa kujifungua. Hudhibitiwa kwa kupimwa na kupewa vidonge vya chuma kwenye clinic ya wajawazito.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 195,
+  "slug": "pre-eclampsia-and-eclampsia",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Pre-eclampsia and eclampsia",
+  "nameSw": "Presha ya mimba na degedege la mimba (Pre-eclampsia na Eclampsia)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Presha kupanda wakati wa ujauzito, na protini kwenye mkojo. Ikiwa kichwa kinauma sana, macho kuona ukungu, mwili kuvimba haraka au degedege, nenda hospitali mara moja.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 196,
+  "slug": "gestational-diabetes",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Gestational diabetes",
+  "nameSw": "Kisukari cha ujauzito (Gestational diabetes)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Sukari ya damu kupanda wakati wa mimba. Hupimwa kwenye clinic ya wajawazito na hudhibitiwa kwa lishe na, ikihitajika, dawa.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 197,
+  "slug": "postpartum-haemorrhage",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Postpartum haemorrhage",
+  "nameSw": "Kutoka damu nyingi baada ya kujifungua (Postpartum haemorrhage)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kutoka damu nyingi baada ya kujifungua. Ni dharura. Kujifungulia hospitali na mkunga/nurse mwenye ujuzi husaidia kuzuia vifo.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 198,
+  "slug": "antepartum-haemorrhage",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Antepartum haemorrhage",
+  "nameSw": "Kutoka damu wakati wa ujauzito",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Damu ukeni wakati wa mimba, hasa miezi ya mwisho. Ni dharura, nenda hospitali mara moja.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 199,
+  "slug": "prolonged-and-obstructed-labour",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Prolonged and obstructed labour",
+  "nameSw": "Uchungu wa muda mrefu au kuzuiwa (Obstructed labour)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Uchungu unaochukua muda mrefu bila mtoto kushuka. Ni dharura; hospitali inaweza kusaidia kwa upasuaji (CS) au vifaa.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 200,
+  "slug": "puerperal-sepsis",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Puerperal sepsis",
+  "nameSw": "Maambukizi baada ya kujifungua (Puerperal sepsis)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Homa, tumbo kuuma au kutokwa maji yenye harufu mbaya baada ya kujifungua. Nenda hospitali haraka.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 201,
+  "slug": "hyperemesis-gravidarum",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Hyperemesis gravidarum",
+  "nameSw": "Kutapika kupita kiasi wakati wa ujauzito (Hyperemesis)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kutapika kunakoshindwa kudhibitiwa kiasi cha kushindwa kula au kunywa. Kunaweza kusababisha kupungukiwa maji; ona daktari.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 202,
+  "slug": "miscarriage-and-ectopic-pregnancy",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Miscarriage and ectopic pregnancy",
+  "nameSw": "Mimba kuharibika na mimba nje ya mfuko wa uzazi (Miscarriage na Ectopic)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kutoka damu au maumivu makali ya tumbo wakati wa mimba changa yanahitaji kuonekana hospitali haraka, hasa maumivu ya upande mmoja au kuzimia.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 203,
+  "slug": "preterm-labour",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Preterm labour",
+  "nameSw": "Uchungu kabla ya wakati (Preterm labour)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Uchungu kuanza kabla ya wiki 37. Nenda hospitali haraka ili mama na mtoto wapate huduma.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 204,
+  "slug": "hiv-in-pregnancy",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "HIV in pregnancy (PMTCT)",
+  "nameSw": "HIV wakati wa ujauzito (PMTCT)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mama mwenye HIV anaweza kujifungua mtoto asiye na HIV akitumia ARV na kufuata ushauri wa clinic. Pima mapema wakati wa ujauzito.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 205,
+  "slug": "syphilis-in-pregnancy",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Syphilis in pregnancy",
+  "nameSw": "Kaswende wakati wa ujauzito",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Inaweza kumwambukiza mtoto tumboni. Kupima kwenye clinic ya wajawazito na kutibiwa mapema kunazuia kaswende ya kuzaliwa.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 206,
+  "slug": "hepatitis-b-and-mother-to-child-transmission",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Hepatitis B and mother-to-child transmission",
+  "nameSw": "Hepatitis B na maambukizi kutoka kwa mama kwenda kwa mtoto",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Mama anaweza kumwambukiza mtoto wakati wa kuzaliwa. Mpe mtoto chanjo ya hepatitis B mapema, na uombe ushauri kwenye clinic.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 207,
+  "slug": "urinary-tract-infection-in-pregnancy",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Urinary tract infection in pregnancy",
+  "nameSw": "UTI wakati wa ujauzito",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Kukojoa kwa maumivu au mara kwa mara, au homa. Matibabu ya mapema huzuia matatizo ya figo na uchungu kabla ya wakati.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 208,
+  "slug": "peripartum-cardiomyopathy",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Peripartum cardiomyopathy",
+  "nameSw": "Moyo kushindwa wakati wa mimba au baada ya kujifungua (Peripartum cardiomyopathy)",
+  "ages": [
+   "AD"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Misuli ya moyo kudhoofika karibu na kujifungua: kupumua kwa shida, miguu kuvimba na uchovu. Nenda hospitali haraka.",
+  "urgent": true,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 209,
+  "slug": "postnatal-depression",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Postnatal depression",
+  "nameSw": "Msongo wa mawazo baada ya kujifungua (Postnatal depression)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Huzuni au wasiwasi unaodumu baada ya kujifungua. Si udhaifu; kuna msaada. Kama una mawazo ya kujiumiza, mwambie mtu unayemwamini au nenda hospitali mara moja.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ },
+ {
+  "no": 210,
+  "slug": "obstetric-fistula",
+  "group": "PREGNANCY",
+  "category": "PREG",
+  "nameEn": "Obstetric fistula",
+  "nameSw": "Fistula ya uzazi (Obstetric fistula)",
+  "ages": [
+   "AD",
+   "TEEN"
+  ],
+  "sex": "F",
+  "howSw": null,
+  "whereSw": null,
+  "counties": [],
+  "zones": [],
+  "aboutSw": "Tundu kati ya njia ya uzazi na kibofu au haja kubwa, mara nyingi baada ya uchungu wa muda mrefu, na kusababisha mkojo/choo kuvuja. Inatibika kwa upasuaji hospitali.",
+  "urgent": false,
+  "provenance": "ADDED_NOT_IN_PDF_TEXT",
+  "needsClinicianReview": true
+ }
+]

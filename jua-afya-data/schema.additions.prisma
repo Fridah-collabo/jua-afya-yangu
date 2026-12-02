@@ -1,0 +1,34 @@
+// DRAFT: merge into src/prisma/schema.prisma once I can see your existing Disease model.
+// Uses Postgres arrays and enums so filters (age, county, zone, group) are indexed and fast.
+
+enum ConditionGroup { COMMUNICABLE NCD HIV CANCER_PATIENTS UNDER_FIVE PREGNANCY }
+enum AgeTag { NB U5 SCH TEEN AD EL ALL }          // newborn, under 5, 5-12, 13-17, 18-59, 60+
+enum SexFocus { ALL F M }
+enum Provenance { PDF ADDED_NOT_IN_PDF_TEXT }
+
+model Condition {
+  id                    Int            @id @default(autoincrement())
+  no                    Int            @unique          // number in the source PDF (1-210)
+  slug                  String         @unique
+  group                 ConditionGroup
+  category              String                          // key in categories.json
+  nameEn                String
+  nameSw                String
+  ages                  AgeTag[]
+  sex                   SexFocus       @default(ALL)
+  howSw                 String?                         // how you get it / cause
+  whereSw               String?                         // prone areas and why
+  counties              String[]
+  zones                 String[]
+  aboutSw               String                          // what it is, key notes
+  urgent                Boolean        @default(false)  // show "go to hospital now" banner
+  provenance            Provenance     @default(PDF)
+  needsClinicianReview  Boolean        @default(true)
+  updatedAt             DateTime       @updatedAt
+
+  @@index([group])
+  @@index([category])
+  @@index([ages], type: Gin)
+  @@index([counties], type: Gin)
+  @@index([zones], type: Gin)
+}
