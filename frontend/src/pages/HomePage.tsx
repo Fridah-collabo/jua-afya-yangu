@@ -42,12 +42,49 @@ export default function HomePage() {
 
   return (
     <>
-      {/* The only gradient in the app. */}
-      <section className="bg-gradient-to-br from-primary to-primary-dark py-16 text-white">
-        <Container className="space-y-8">
+      <section className="relative min-h-[420px] overflow-hidden bg-primary-dark text-white sm:min-h-[460px]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 grid grid-cols-3"
+        >
+          <div className="relative h-full w-full overflow-hidden">
+            <img
+              src="/media/pic1.jpg"
+              alt=""
+              className="h-full w-full object-cover object-center"
+            />
+          </div>
+
+          <div className="relative h-full w-full overflow-hidden">
+            <video
+              src="/media/clip1.mp4"
+              poster="/media/pic1.jpg"
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="h-full w-full object-cover object-center"
+            />
+          </div>
+
+          <div className="relative h-full w-full overflow-hidden">
+            <img
+              src="/media/pic2.jpg"
+              alt=""
+              className="h-full w-full object-cover object-center"
+            />
+          </div>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary-dark/90 via-primary-dark/80 to-primary-dark/70"
+        />
+
+        <Container className="relative z-10 flex min-h-[420px] flex-col justify-center space-y-8 py-16 sm:min-h-[460px]">
           <div className="max-w-3xl space-y-6">
-            <h1 className="text-4xl text-white sm:text-5xl lg:text-6xl">{SLOGAN}</h1>
-            <p className="max-w-2xl text-lg text-white/90">
+            <h1 className="text-4xl text-white drop-shadow-sm sm:text-5xl lg:text-6xl">{SLOGAN}</h1>
+            <p className="max-w-2xl text-lg text-white/95 drop-shadow-sm">
               Elewa magonjwa ya kawaida kwa Kiswahili rahisi, jua dalili za hatari, na upate hospitali iliyo karibu nawe.
             </p>
           </div>

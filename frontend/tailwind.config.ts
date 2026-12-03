@@ -13,8 +13,8 @@ export default {
         alert: { DEFAULT: "#B42318", tint: "#FDECEA" },
       },
       fontFamily: {
-        heading: ["Sora", "ui-sans-serif", "system-ui", "sans-serif"],
-        sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+        heading: ["Fraunces", "Georgia", "serif"],
+        sans: ["DM Sans", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       boxShadow: {
         card: "0 1px 3px rgba(0,0,0,0.06)",
