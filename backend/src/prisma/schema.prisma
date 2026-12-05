@@ -22,11 +22,11 @@ model Disease {
   nameSw        String
   nameEn        String
   category      DiseaseCategory
-  descriptionSw String          @db.Text
+  descriptionSw String
   symptomsSw    String[]
   causesSw      String[]
   preventionSw  String[]
-  treatmentSw   String          @db.Text
+  treatmentSw   String
   redFlagsSw    String[]
   ageGroups     AgeGroup[]
   gender        Gender          @default(ALL)
@@ -35,6 +35,25 @@ model Disease {
   updatedAt     DateTime        @updatedAt
 
   @@index([category])
+}
+
+model HospitalCache {
+  id        String   @id @default(cuid())
+  cacheKey  String   @unique
+  payload   Json
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([expiresAt])
+}
+
+model HospitalDetailCache {
+  placeId   String   @id
+  payload   Json
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([expiresAt])
 }
 
 enum DiseaseCategory {
@@ -62,23 +81,4 @@ enum Severity {
   MILD
   MODERATE
   SEVERE
-}
-
-model HospitalCache {
-  id        String   @id @default(cuid())
-  cacheKey  String   @unique // `${latRounded}:${lngRounded}:${radius}:${type}`
-  payload   Json
-  expiresAt DateTime
-  createdAt DateTime @default(now())
-
-  @@index([expiresAt])
-}
-
-model HospitalDetailCache {
-  placeId   String   @id
-  payload   Json
-  expiresAt DateTime
-  createdAt DateTime @default(now())
-
-  @@index([expiresAt])
 }
